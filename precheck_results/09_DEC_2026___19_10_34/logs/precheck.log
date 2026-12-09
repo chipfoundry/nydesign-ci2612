@@ -1,0 +1,10 @@
+2026-12-09 19:10:34 [INFO] Extracting compressed files in: /tmp/tmphtpym8dz/repo
+2026-12-09 19:10:34 [CRITICAL] make uncompress reported success (exit 0) but produced no gds/*.gds files in /tmp/tmphtpym8dz/repo/gds. stderr tail: find: ‘./gds’: No such file or directory
+/bin/bash: line 1: cd: openlane: No such file or directory
+/bin/bash: line 1: cd: openlane: No such file or directory
+/bin/bash: line 1: cd: openlane: No such file or directory
+/bin/bash: line 1: cd: openlane: No such file or directory
+/bin/bash: line 1: cd: openlane: No such file or directory
+/bin/bash: line 1: cd: openlane: No such file or directory
+/bin/bash: line 1: cd: openlane: No such file or directory
+/bin/bash: line 1: cd: openlane: No such file or directory | stdout tail: All files are uncompressed!
