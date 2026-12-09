@@ -1,0 +1,4749 @@
+<svg
+  viewBox="0 0 3166.63 4766.63"
+  style="max-width:100%"
+  xmlns="http://www.w3.org/2000/svg"
+>
+  <style>
+    rect.spine {
+      fill: #dde;
+    }
+
+    rect.ctrl {
+      fill: orange;
+    }
+
+    rect.mux {
+      fill: purple;
+    }
+
+    rect.analog-mux {
+      fill: #4e674e;
+    }
+
+    rect.mux:hover {
+      fill: #aa00aa;
+    }
+
+    rect.tile {
+      fill: #d8d8d8;
+    }
+
+    rect.tile.project {
+      fill: #d0d;
+    }
+
+    rect.tile.analog {
+      fill: darkseagreen;
+    }
+
+    rect.tile.project:hover {
+      fill: cyan;
+    }
+
+    rect.tile.reserved {
+      fill: #ebe;
+    }
+
+    rect.tile.program-reserved {
+      fill: #c8e6c9;
+    }
+
+    rect.tile.dimmed {
+      fill: #e9e;
+    }
+
+    rect.tile.analog.dimmed {
+      fill: #b1c3b1;
+    }
+
+    rect.tile.highlight {
+      fill: #08d;
+    }
+
+    rect.tile.micro-tile-container {
+      fill: #535;
+    }
+
+    rect.tile.micro-tile,
+    rect.tile.micro-tile-empty {
+      stroke: #535;
+      stroke-width: 2;
+    }
+
+    rect.tile.micro-tile-empty {
+      fill: #f4f4f4;
+    }
+  </style>
+  <!--$-->
+  <style>
+    rect.tile.project[data-addr="%MUX_ADDRESS%"] {
+      fill: #08d;
+    }
+
+    /* %EXTRA_STYLES% */
+  </style>
+  <rect
+    x="0"
+    y="0"
+    width="3166.63"
+    height="4766.63"
+    fill="#eee"
+    stroke="black"
+    stroke-width="5"
+  ></rect>
+  <rect
+    class="spine"
+    x="1532.3999999999999"
+    y="223.26999999999998"
+    width="100"
+    height="4284"
+  ></rect>
+  <rect
+    class="ctrl"
+    x="1489.48"
+    y="2328.8299999999995"
+    width="185.84"
+    height="111.52"
+  >
+    <title>Controller</title>
+  </rect>
+  <!--$-->
+  <rect class="mux" x="99.36" y="216.07" width="1389.2" height="54.4">
+    <title>Mux</title>
+  </rect>
+  <rect
+    class="spine"
+    x="1488.56"
+    y="223.26999999999998"
+    width="187.68"
+    height="40"
+  ></rect>
+  <rect class="mux" x="1676.24" y="216.07" width="1389.2" height="54.4">
+    <title>Mux</title>
+  </rect>
+  <rect class="spine" x="1488.56" y="508.87" width="187.68" height="40"></rect>
+  <rect class="mux" x="1676.24" y="501.67" width="1389.2" height="54.4">
+    <title>Mux</title>
+  </rect>
+  <rect class="mux" x="99.36" y="787.27" width="1389.2" height="54.4">
+    <title>Mux</title>
+  </rect>
+  <rect class="spine" x="1488.56" y="794.47" width="187.68" height="40"></rect>
+  <rect class="mux" x="1676.24" y="787.27" width="1389.2" height="54.4">
+    <title>Mux</title>
+  </rect>
+  <rect
+    class="mux"
+    x="99.36"
+    y="1072.8700000000001"
+    width="1389.2"
+    height="54.4"
+  >
+    <title>Mux</title>
+  </rect>
+  <rect
+    data-hk="02a10"
+    class="spine"
+    x="1488.56"
+    y="1080.0700000000002"
+    width="187.68"
+    height="40"
+  ></rect>
+  <rect
+    data-hk="02a120"
+    class="mux"
+    x="99.36"
+    y="1358.47"
+    width="1389.2"
+    height="54.4"
+  >
+    <title>Mux</title>
+  </rect>
+  <rect
+    data-hk="02a13"
+    class="spine"
+    x="1488.56"
+    y="1365.67"
+    width="187.68"
+    height="40"
+  ></rect>
+  <rect
+    data-hk="02a140"
+    class="mux"
+    x="1676.24"
+    y="1358.47"
+    width="1389.2"
+    height="54.4"
+  >
+    <title>Mux</title>
+  </rect>
+  <rect
+    data-hk="02a150"
+    class="mux"
+    x="99.36"
+    y="1644.07"
+    width="1389.2"
+    height="54.4"
+  >
+    <title>Mux</title>
+  </rect>
+  <rect
+    data-hk="02a16"
+    class="spine"
+    x="1488.56"
+    y="1651.27"
+    width="187.68"
+    height="40"
+  ></rect>
+  <rect
+    data-hk="02a170"
+    class="analog-mux"
+    x="1676.24"
+    y="1644.07"
+    width="1389.2"
+    height="54.4"
+  >
+    <title>Analog Mux</title>
+  </rect>
+  <rect
+    data-hk="02a180"
+    class="mux"
+    x="99.36"
+    y="1929.67"
+    width="1389.2"
+    height="54.4"
+  >
+    <title>Mux</title>
+  </rect>
+  <rect
+    data-hk="02a19"
+    class="spine"
+    x="1488.56"
+    y="1936.8700000000001"
+    width="187.68"
+    height="40"
+  ></rect>
+  <rect
+    data-hk="02a200"
+    class="mux"
+    x="1676.24"
+    y="1929.67"
+    width="1389.2"
+    height="54.4"
+  >
+    <title>Mux</title>
+  </rect>
+  <rect
+    data-hk="02a210"
+    class="mux"
+    x="99.36"
+    y="2215.2700000000004"
+    width="1389.2"
+    height="54.4"
+  >
+    <title>Mux</title>
+  </rect>
+  <rect
+    data-hk="02a22"
+    class="spine"
+    x="1488.56"
+    y="2222.4700000000003"
+    width="187.68"
+    height="40"
+  ></rect>
+  <rect
+    data-hk="02a240"
+    class="mux"
+    x="99.36"
+    y="2500.8700000000003"
+    width="1389.2"
+    height="54.4"
+  >
+    <title>Mux</title>
+  </rect>
+  <rect
+    data-hk="02a25"
+    class="spine"
+    x="1488.56"
+    y="2508.07"
+    width="187.68"
+    height="40"
+  ></rect>
+  <rect
+    data-hk="02a260"
+    class="mux"
+    x="1676.24"
+    y="2500.8700000000003"
+    width="1389.2"
+    height="54.4"
+  >
+    <title>Mux</title>
+  </rect>
+  <rect
+    data-hk="02a270"
+    class="mux"
+    x="99.36"
+    y="2786.4700000000003"
+    width="1389.2"
+    height="54.4"
+  >
+    <title>Mux</title>
+  </rect>
+  <rect
+    data-hk="02a28"
+    class="spine"
+    x="1488.56"
+    y="2793.67"
+    width="187.68"
+    height="40"
+  ></rect>
+  <rect
+    data-hk="02a290"
+    class="mux"
+    x="1676.24"
+    y="2786.4700000000003"
+    width="1389.2"
+    height="54.4"
+  >
+    <title>Mux</title>
+  </rect>
+  <rect
+    data-hk="02a300"
+    class="mux"
+    x="99.36"
+    y="3072.07"
+    width="1389.2"
+    height="54.4"
+  >
+    <title>Mux</title>
+  </rect>
+  <rect
+    data-hk="02a31"
+    class="spine"
+    x="1488.56"
+    y="3079.27"
+    width="187.68"
+    height="40"
+  ></rect>
+  <rect
+    data-hk="02a320"
+    class="mux"
+    x="1676.24"
+    y="3072.07"
+    width="1389.2"
+    height="54.4"
+  >
+    <title>Mux</title>
+  </rect>
+  <rect
+    data-hk="02a330"
+    class="analog-mux"
+    x="99.36"
+    y="3357.6700000000005"
+    width="1389.2"
+    height="54.4"
+  >
+    <title>Analog Mux</title>
+  </rect>
+  <rect
+    data-hk="02a34"
+    class="spine"
+    x="1488.56"
+    y="3364.8700000000003"
+    width="187.68"
+    height="40"
+  ></rect>
+  <rect
+    data-hk="02a350"
+    class="mux"
+    x="1676.24"
+    y="3357.6700000000005"
+    width="1389.2"
+    height="54.4"
+  >
+    <title>Mux</title>
+  </rect>
+  <rect
+    data-hk="02a360"
+    class="mux"
+    x="99.36"
+    y="3643.2700000000004"
+    width="1389.2"
+    height="54.4"
+  >
+    <title>Mux</title>
+  </rect>
+  <rect
+    data-hk="02a37"
+    class="spine"
+    x="1488.56"
+    y="3650.4700000000003"
+    width="187.68"
+    height="40"
+  ></rect>
+  <rect
+    data-hk="02a380"
+    class="mux"
+    x="1676.24"
+    y="3643.2700000000004"
+    width="1389.2"
+    height="54.4"
+  >
+    <title>Mux</title>
+  </rect>
+  <rect
+    data-hk="02a390"
+    class="mux"
+    x="99.36"
+    y="3928.8700000000003"
+    width="1389.2"
+    height="54.4"
+  >
+    <title>Mux</title>
+  </rect>
+  <rect
+    data-hk="02a40"
+    class="spine"
+    x="1488.56"
+    y="3936.07"
+    width="187.68"
+    height="40"
+  ></rect>
+  <rect
+    data-hk="02a410"
+    class="mux"
+    x="1676.24"
+    y="3928.8700000000003"
+    width="1389.2"
+    height="54.4"
+  >
+    <title>Mux</title>
+  </rect>
+  <rect
+    data-hk="02a420"
+    class="mux"
+    x="99.36"
+    y="4214.47"
+    width="1389.2"
+    height="54.4"
+  >
+    <title>Mux</title>
+  </rect>
+  <rect
+    data-hk="02a43"
+    class="spine"
+    x="1488.56"
+    y="4221.67"
+    width="187.68"
+    height="40"
+  ></rect>
+  <rect
+    data-hk="02a440"
+    class="mux"
+    x="1676.24"
+    y="4214.47"
+    width="1389.2"
+    height="54.4"
+  >
+    <title>Mux</title>
+  </rect>
+  <rect
+    data-hk="02a450"
+    class="mux"
+    x="99.36"
+    y="4500.07"
+    width="1389.2"
+    height="54.4"
+  >
+    <title>Mux</title>
+  </rect>
+  <rect
+    data-hk="02a46"
+    class="spine"
+    x="1488.56"
+    y="4507.2699999999995"
+    width="187.68"
+    height="40"
+  ></rect>
+  <rect
+    data-hk="02a470"
+    class="mux"
+    x="1676.24"
+    y="4500.07"
+    width="1389.2"
+    height="54.4"
+  >
+    <title>Mux</title>
+  </rect>
+  <!--$--><svg>
+    <a href="/chips/ttsky26d/000">
+      <rect
+        class="tile project"
+        data-addr="0"
+        x="1327.5599999999997"
+        y="2386.629999999999"
+        width="161"
+        height="111.52"
+      >
+        <title><!--$-->tt_um_chip_rom <!--$-->(Chip ROM)</title>
+      </rect>
+    </a></svg
+  ><svg>
+    <a href="/chips/ttsky26d/001">
+      <rect
+        class="tile project"
+        data-addr="1"
+        x="1327.5599999999997"
+        y="2557.9899999999993"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_factory_test <!--$-->(Tiny Tapeout Factory Test)
+        </title>
+      </rect>
+    </a></svg
+  ><svg>
+    <a href="/chips/ttsky26d/911">
+      <rect
+        class="tile project"
+        data-addr="911"
+        x="110.4"
+        y="4557.19"
+        width="161"
+        height="111.52"
+      >
+        <title><!--$-->tt_um_ORIEL_TTPROJECT0110 <!--$-->(TTPROJECT0110)</title>
+      </rect>
+    </a></svg
+  ><svg>
+    <a href="/chips/ttsky26d/909">
+      <rect
+        class="tile project"
+        data-addr="909"
+        x="284.28000000000003"
+        y="4557.19"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_josue_vga_playground <!--$-->(Josue VGA Playground)
+        </title>
+      </rect>
+    </a></svg
+  ><svg>
+    <a href="/chips/ttsky26d/907">
+      <rect
+        class="tile project"
+        data-addr="907"
+        x="458.16"
+        y="4557.19"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_476352934999963649 <!--$-->(1stdesign)
+        </title>
+      </rect>
+    </a></svg
+  ><svg>
+    <a href="/chips/ttsky26d/484">
+      <rect
+        class="tile project analog"
+        data-addr="484"
+        x="2024"
+        y="1415.5899999999992"
+        width="161"
+        height="225.76"
+      >
+        <title><!--$-->tt_um_ISHIKAI_SARADC <!--$-->(ISHI-KAI's SAR-ADC)</title>
+      </rect>
+    </a></svg
+  ><svg>
+    <a href="/chips/ttsky26d/257">
+      <rect
+        class="tile project"
+        data-addr="257"
+        x="1327.5599999999997"
+        y="3129.1899999999996"
+        width="161"
+        height="225.76"
+      >
+        <title><!--$-->tt_um_fommil_polkadot_E4M3 <!--$-->(polkadot)</title>
+      </rect>
+    </a></svg
+  ><svg>
+    <a href="/chips/ttsky26d/512">
+      <rect
+        class="tile project"
+        data-addr="512"
+        x="1327.5599999999997"
+        y="3414.7899999999995"
+        width="161"
+        height="225.76"
+      >
+        <title>
+          <!--$-->tt_um_keropiyo_am_radio_2 <!--$-->(Keropiyo Tiny AM Radio)
+        </title>
+      </rect>
+    </a></svg
+  ><svg>
+    <a href="/chips/ttsky26d/905">
+      <rect
+        class="tile project"
+        data-addr="905"
+        x="632.04"
+        y="4557.19"
+        width="161"
+        height="111.52"
+      >
+        <title><!--$-->tt_um_camiheres_CAMILA <!--$-->(3312)</title>
+      </rect>
+    </a></svg
+  ><svg>
+    <a href="/chips/ttsky26d/903">
+      <rect
+        class="tile project"
+        data-addr="903"
+        x="805.92"
+        y="4557.19"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_476709498841751553 <!--$-->(kfl_RF_2026 - Radio
+          channel activity monitor)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03a100">
+    <a href="/chips/ttsky26d/901">
+      <rect
+        class="tile project"
+        data-addr="901"
+        x="979.8"
+        y="4557.19"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_476707868817515521 <!--$-->(Tiny Tapeout
+          compuertas)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03a110">
+    <a href="/chips/ttsky26d/899">
+      <rect
+        class="tile project"
+        data-addr="899"
+        x="1153.6799999999998"
+        y="4557.19"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_476709230859236353 <!--$-->(Tiny Tapeout Template
+          Copy)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03a120">
+    <a href="/chips/ttsky26d/897">
+      <rect
+        class="tile project"
+        data-addr="897"
+        x="1327.5599999999997"
+        y="4557.19"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_evaristocaribeiro_notredamefootballasic <!--$-->(Notre
+          Dame Football ASIC)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03a130">
+    <a href="/chips/ttsky26d/961">
+      <rect
+        class="tile project"
+        data-addr="961"
+        x="1676.24"
+        y="4557.19"
+        width="161"
+        height="111.52"
+      >
+        <title><!--$-->tt_um_wokwi_476708995522037761 <!--$--></title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03a140">
+    <a href="/chips/ttsky26d/963">
+      <rect
+        class="tile project"
+        data-addr="963"
+        x="1850.12"
+        y="4557.19"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_fabianpg3_comb_filter <!--$-->(Simple comb filter using
+          PMODs AD1 &amp; DA3)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03a150">
+    <a href="/chips/ttsky26d/965">
+      <rect
+        class="tile project"
+        data-addr="965"
+        x="2024"
+        y="4557.19"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_malex1269_rana_dorada <!--$-->(Rana Dorada Run)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03a160">
+    <a href="/chips/ttsky26d/967">
+      <rect
+        class="tile project"
+        data-addr="967"
+        x="2197.88"
+        y="4557.19"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_414120404427608065 <!--$-->(Tiny Tapeout 9
+          Template Copy)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03a170">
+    <a href="/chips/ttsky26d/969">
+      <rect
+        class="tile project"
+        data-addr="969"
+        x="2371.76"
+        y="4557.19"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_476709817739990017 <!--$-->(Tiny Tapeout Template
+          RB)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03a180">
+    <a href="/chips/ttsky26d/971">
+      <rect
+        class="tile project"
+        data-addr="971"
+        x="2545.64"
+        y="4557.19"
+        width="161"
+        height="111.52"
+      >
+        <title><!--$-->tt_um_wokwi_476706197982687233 <!--$--></title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03a190">
+    <a href="/chips/ttsky26d/973">
+      <rect
+        class="tile project"
+        data-addr="973"
+        x="2719.52"
+        y="4557.19"
+        width="161"
+        height="111.52"
+      >
+        <title><!--$-->tt_um_DaysiB_VERILOG <!--$-->(VERILOG)</title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03a200">
+    <a href="/chips/ttsky26d/975">
+      <rect
+        class="tile project"
+        data-addr="975"
+        x="2893.3999999999996"
+        y="4557.19"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_476709947486621697 <!--$-->(Tiny Tapeout Template
+          Copy PWM Generator)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03a210">
+    <a href="/chips/ttsky26d/032">
+      <rect
+        class="tile project"
+        data-addr="32"
+        x="1327.5599999999997"
+        y="2272.3899999999994"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_476698583341509633 <!--$-->(Vale's first wokwi
+          design)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03a220">
+    <a href="/chips/ttsky26d/868">
+      <rect
+        class="tile project"
+        data-addr="868"
+        x="2024"
+        y="558.789999999999"
+        width="161"
+        height="111.52"
+      >
+        <title><!--$-->tt_um_ESTJETM_MULTIFACE <!--$-->(MUTIFACE)</title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03a230">
+    <a href="/chips/ttsky26d/870">
+      <rect
+        class="tile project"
+        data-addr="870"
+        x="2197.88"
+        y="558.789999999999"
+        width="161"
+        height="111.52"
+      >
+        <title><!--$-->tt_um_vga_nancoo <!--$-->(TTSKY-Verilog-example)</title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03a240">
+    <a href="/chips/ttsky26d/872">
+      <rect
+        class="tile project"
+        data-addr="872"
+        x="2371.76"
+        y="558.789999999999"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_3d2yy_moving_sine_wave <!--$-->(Animated VGA Sine Wave)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03a250">
+    <a href="/chips/ttsky26d/874">
+      <rect
+        class="tile project"
+        data-addr="874"
+        x="2545.64"
+        y="558.789999999999"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_delariveragustavo_Proyecto002
+          <!--$-->(ALgoritmo_redes_neuronales)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03a260">
+    <a href="/chips/ttsky26d/876">
+      <rect
+        class="tile project"
+        data-addr="876"
+        x="2719.52"
+        y="558.789999999999"
+        width="161"
+        height="111.52"
+      >
+        <title><!--$-->tt_um_wokwi_476709198626006017 <!--$-->(7C)</title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03a270">
+    <a href="/chips/ttsky26d/878">
+      <rect
+        class="tile project"
+        data-addr="878"
+        x="2893.3999999999996"
+        y="558.789999999999"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_NullZero_VGApsyOp <!--$-->(VGA psyco Operation)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03a280">
+    <a href="/chips/ttsky26d/783">
+      <rect
+        class="tile project"
+        data-addr="783"
+        x="110.4"
+        y="4271.589999999999"
+        width="161"
+        height="111.52"
+      >
+        <title><!--$-->tt_um_wokwi_476698697037596673 <!--$-->(TT_edwin)</title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03a290">
+    <a href="/chips/ttsky26d/781">
+      <rect
+        class="tile project"
+        data-addr="781"
+        x="284.28000000000003"
+        y="4271.589999999999"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_lurayd_iscpe <!--$-->(In-Situ Self-Configuring Protocol
+          Engine)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03a300">
+    <a href="/chips/ttsky26d/779">
+      <rect
+        class="tile project"
+        data-addr="779"
+        x="458.16"
+        y="4271.589999999999"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_476711029635064833 <!--$-->(tpu(bidir) Copy)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03a310">
+    <a href="/chips/ttsky26d/238">
+      <rect
+        class="tile project"
+        data-addr="238"
+        x="2719.52"
+        y="1986.7899999999995"
+        width="334.88"
+        height="225.76"
+      >
+        <title><!--$-->tt_um_sr_ga1_srb2149 <!--$-->(SR-GA1)</title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03a320">
+    <a href="/chips/ttsky26d/777">
+      <rect
+        class="tile project"
+        data-addr="777"
+        x="632.04"
+        y="4271.589999999999"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_476707442795703297 <!--$-->(8-bit random number
+          generator Copy)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03a330">
+    <a href="/chips/ttsky26d/775">
+      <rect
+        class="tile project"
+        data-addr="775"
+        x="805.92"
+        y="4271.589999999999"
+        width="161"
+        height="111.52"
+      >
+        <title><!--$-->tt_um_wokwi_476712167456626689 <!--$-->(p_cont)</title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03a340">
+    <a href="/chips/ttsky26d/773">
+      <rect
+        class="tile project"
+        data-addr="773"
+        x="979.8"
+        y="4271.589999999999"
+        width="161"
+        height="111.52"
+      >
+        <title><!--$-->tt_um_XzT07_VGAPLAY <!--$-->(Xzt VGA PLayground)</title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03a350">
+    <a href="/chips/ttsky26d/771">
+      <rect
+        class="tile project"
+        data-addr="771"
+        x="1153.6799999999998"
+        y="4271.589999999999"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_476711048900554753 <!--$-->(Ameth project)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03a360">
+    <a href="/chips/ttsky26d/769">
+      <rect
+        class="tile project"
+        data-addr="769"
+        x="1327.5599999999997"
+        y="4271.589999999999"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_476712026836276225 <!--$-->(ALERTA TEMPRANA TINY)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03a370">
+    <a href="/chips/ttsky26d/833">
+      <rect
+        class="tile project"
+        data-addr="833"
+        x="1676.24"
+        y="4271.589999999999"
+        width="161"
+        height="111.52"
+      >
+        <title><!--$-->tt_um_wokwi_476712711844844545 <!--$-->(david)</title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03a380">
+    <a href="/chips/ttsky26d/835">
+      <rect
+        class="tile project"
+        data-addr="835"
+        x="1850.12"
+        y="4271.589999999999"
+        width="161"
+        height="111.52"
+      >
+        <title><!--$-->tt_um_Dany_IEEE <!--$-->(IEEE Ecuador)</title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03a390">
+    <a href="/chips/ttsky26d/837">
+      <rect
+        class="tile project"
+        data-addr="837"
+        x="2024"
+        y="4271.589999999999"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_rebeccargb_universal_decoder <!--$-->(Universal Binary
+          to Segment Decoder)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03a400">
+    <a href="/chips/ttsky26d/839">
+      <rect
+        class="tile project"
+        data-addr="839"
+        x="2197.88"
+        y="4271.589999999999"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_rebeccargb_hardware_utf8 <!--$-->(Hardware UTF
+          Encoder/Decoder)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03a410">
+    <a href="/chips/ttsky26d/841">
+      <rect
+        class="tile project"
+        data-addr="841"
+        x="2371.76"
+        y="4271.589999999999"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_rebeccargb_intercal_alu <!--$-->(INTERCAL ALU)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03a420">
+    <a href="/chips/ttsky26d/034">
+      <rect
+        class="tile project"
+        data-addr="34"
+        x="1153.6799999999998"
+        y="2272.3899999999994"
+        width="161"
+        height="225.76"
+      >
+        <title><!--$-->tt_um_rebeccargb_vga_pride <!--$-->(VGA Pride)</title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03a430">
+    <a href="/chips/ttsky26d/843">
+      <rect
+        class="tile project"
+        data-addr="843"
+        x="2545.64"
+        y="4271.589999999999"
+        width="161"
+        height="111.52"
+      >
+        <title><!--$-->tt_um_lulago3003_flappy <!--$-->(Flappy Luis)</title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03a440">
+    <a href="/chips/ttsky26d/845">
+      <rect
+        class="tile project"
+        data-addr="845"
+        x="2719.52"
+        y="4271.589999999999"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_samyak_krish_morse_codec <!--$-->(A Binary-Tree-Based
+          Dual-Mode Morse Communication Engine with Pulse-Duration Encoding)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03a450">
+    <a href="/chips/ttsky26d/847">
+      <rect
+        class="tile project"
+        data-addr="847"
+        x="2893.3999999999996"
+        y="4271.589999999999"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_approximate_mac <!--$-->(Configurable Approximate MAC)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03a460">
+    <a href="/chips/ttsky26d/520">
+      <rect
+        class="tile project analog"
+        data-addr="520"
+        x="632.04"
+        y="3414.7899999999995"
+        width="161"
+        height="225.76"
+      >
+        <title>
+          <!--$-->tt_um_mylesbell_snn <!--$-->(Analogue SNN Building Blocks)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03a470">
+    <a href="/chips/ttsky26d/174">
+      <rect
+        class="tile project"
+        data-addr="174"
+        x="110.4"
+        y="1986.7899999999995"
+        width="161"
+        height="111.52"
+      >
+        <title><!--$-->tt_um_derrykervin_cardmcu_c0 <!--$-->(CardMCU C0)</title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03a480">
+    <a href="/chips/ttsky26d/172">
+      <rect
+        class="tile project"
+        data-addr="172"
+        x="284.28000000000003"
+        y="1986.7899999999995"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_urish_simon <!--$-->(Simon Says memory game)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03a490">
+    <a href="/chips/ttsky26d/170">
+      <rect
+        class="tile project"
+        data-addr="170"
+        x="458.16"
+        y="1986.7899999999995"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_brayanc24_tinyplc8 <!--$-->(TinyPLC-8 Conveyor
+          Controller)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03a500">
+    <a href="/chips/ttsky26d/168">
+      <rect
+        class="tile project"
+        data-addr="168"
+        x="632.04"
+        y="1986.7899999999995"
+        width="161"
+        height="111.52"
+      >
+        <title><!--$-->tt_um_fernandodli_jumpgame <!--$-->(jump game)</title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03a510">
+    <a href="/chips/ttsky26d/166">
+      <rect
+        class="tile project"
+        data-addr="166"
+        x="805.92"
+        y="1986.7899999999995"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_breakout <!--$-->(Tiny Breakout + Pong + Pacman)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03a520">
+    <a href="/chips/ttsky26d/078">
+      <rect
+        class="tile project"
+        data-addr="78"
+        x="2719.52"
+        y="2272.3899999999994"
+        width="334.88"
+        height="225.76"
+      >
+        <title>
+          <!--$-->tt_um_nikodemetrashvili20_ro_puf <!--$-->(Three-arm
+          ring-oscillator PUF)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03a530">
+    <a href="/chips/ttsky26d/164">
+      <rect
+        class="tile project"
+        data-addr="164"
+        x="979.8"
+        y="1986.7899999999995"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_davispe1_invaders <!--$-->(VGA Space Invaders)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03a540">
+    <a href="/chips/ttsky26d/744">
+      <rect
+        class="tile project"
+        data-addr="744"
+        x="1676.24"
+        y="844.3899999999994"
+        width="856.52"
+        height="511.36"
+      >
+        <title><!--$-->tt_um_rv32_linux_soc <!--$-->(RV32 Linux SoC)</title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03a550">
+    <a href="/chips/ttsky26d/162">
+      <rect
+        class="tile project"
+        data-addr="162"
+        x="1153.6799999999998"
+        y="1986.7899999999995"
+        width="161"
+        height="111.52"
+      >
+        <title><!--$-->tt_um_mario_levels <!--$-->(Mario goes ASIC)</title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03a560">
+    <a href="/chips/ttsky26d/546">
+      <rect
+        class="tile project"
+        data-addr="546"
+        x="1153.6799999999998"
+        y="1129.9899999999993"
+        width="334.88"
+        height="225.76"
+      >
+        <title>
+          <!--$-->tt_um_scim_core <!--$-->(CIMTinyTO: Stochastic &amp; Digital
+          CIM Accelerator)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03a570">
+    <a href="/chips/ttsky26d/135">
+      <rect
+        class="tile project"
+        data-addr="135"
+        x="805.92"
+        y="2843.5899999999992"
+        width="161"
+        height="225.76"
+      >
+        <title>
+          <!--$-->tt_um_disdi_swdcap <!--$-->(swdcap: SWD debug port with EIO)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03a580">
+    <a href="/chips/ttsky26d/133">
+      <rect
+        class="tile project"
+        data-addr="133"
+        x="979.8"
+        y="2843.5899999999992"
+        width="161"
+        height="225.76"
+      >
+        <title>
+          <!--$-->tt_um_trewlyvuive_4bitcomp <!--$-->(A simple 4 bit cpu)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03a590">
+    <a href="/chips/ttsky26d/160">
+      <rect
+        class="tile project"
+        data-addr="160"
+        x="1327.5599999999997"
+        y="1986.7899999999995"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_chiuhanhui_bit_clock <!--$-->(6-Digit 7-Segment Clock
+          with Alarm)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03a600">
+    <a href="/chips/ttsky26d/321">
+      <rect
+        class="tile project"
+        data-addr="321"
+        x="1676.24"
+        y="3129.1899999999996"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_filthyfil_hack <!--$-->(tt_um_hack_computer)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03a610">
+    <a href="/chips/ttsky26d/229">
+      <rect
+        class="tile project analog"
+        data-addr="229"
+        x="2024"
+        y="1701.1899999999996"
+        width="161"
+        height="225.76"
+      >
+        <title>
+          <!--$-->tt_um_marvinbrth_opamp_rrio_cgm_3v3 <!--$-->(SKY130
+          Rail-to-Rail OpAmp)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03a620">
+    <a href="/chips/ttsky26d/323">
+      <rect
+        class="tile project"
+        data-addr="323"
+        x="1850.12"
+        y="3129.1899999999996"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_SpiralBL0CK_rot13_encoder <!--$-->(ROT 13 ENCODER +
+          DISPAY ON DISPAY 4 BIT MODE)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03a630">
+    <a href="/chips/ttsky26d/239">
+      <rect
+        class="tile project analog"
+        data-addr="239"
+        x="2545.64"
+        y="1701.1899999999996"
+        width="508.76"
+        height="225.76"
+      >
+        <title><!--$-->tt_um_mattvenn_radio <!--$-->(433 MHz OOK radio)</title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03a640">
+    <a href="/chips/ttsky26d/233">
+      <rect
+        class="tile project analog"
+        data-addr="233"
+        x="2197.88"
+        y="1701.1899999999996"
+        width="334.88"
+        height="225.76"
+      >
+        <title>
+          <!--$-->tt_um_vermiscore_vco_div <!--$-->(5GHz VCO with /8 divider)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03a650">
+    <a href="/chips/ttsky26d/325">
+      <rect
+        class="tile project"
+        data-addr="325"
+        x="2024"
+        y="3129.1899999999996"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_477581406276581377 <!--$-->(Tiny Tapeout Template
+          Copy- Abdul Hayee)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03a660">
+    <a href="/chips/ttsky26d/327">
+      <rect
+        class="tile project"
+        data-addr="327"
+        x="2197.88"
+        y="3129.1899999999996"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_maxeland07_tiny_tiny_tapeout_macro_edition_1x1
+          <!--$-->(Tiny Tiny Tapeout: macro edition (1x1))
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03a670">
+    <a href="/chips/ttsky26d/643">
+      <rect
+        class="tile project"
+        data-addr="643"
+        x="1153.6799999999998"
+        y="3985.99"
+        width="334.88"
+        height="225.76"
+      >
+        <title>
+          <!--$-->tt_um_hades <!--$-->(HADES: Hamming-Aware Decode, Execute, and
+          Search)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03a680">
+    <a href="/chips/ttsky26d/046">
+      <rect
+        class="tile project"
+        data-addr="46"
+        x="110.4"
+        y="2272.3899999999994"
+        width="1030.4"
+        height="225.76"
+      >
+        <title>
+          <!--$-->tt_um_barrylee911_adc3542_ddr <!--$-->(ADC3543 DDR receiver)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03a690">
+    <a href="/chips/ttsky26d/225">
+      <rect
+        class="tile project analog"
+        data-addr="225"
+        x="1676.24"
+        y="1701.1899999999996"
+        width="161"
+        height="225.76"
+      >
+        <title>
+          <!--$-->tt_um_4Bit_SAR_ADC <!--$-->(4-Bit Successive Approximation
+          ADC)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03a700">
+    <a href="/chips/ttsky26d/329">
+      <rect
+        class="tile project"
+        data-addr="329"
+        x="2371.76"
+        y="3129.1899999999996"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_478038518092558337 <!--$-->(Tiny Tapeout Template
+          Copy)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03a710">
+    <a href="/chips/ttsky26d/331">
+      <rect
+        class="tile project"
+        data-addr="331"
+        x="2545.64"
+        y="3129.1899999999996"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_478038621459129345 <!--$-->(Artun giray)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03a720">
+    <a href="/chips/ttsky26d/333">
+      <rect
+        class="tile project"
+        data-addr="333"
+        x="2719.52"
+        y="3129.1899999999996"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_478037100343886849 <!--$-->(cagan chip)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03a730">
+    <a href="/chips/ttsky26d/335">
+      <rect
+        class="tile project"
+        data-addr="335"
+        x="2893.3999999999996"
+        y="3129.1899999999996"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_478036861577773057 <!--$-->(Tiny Tapeout Template
+          Copy)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03a740">
+    <a href="/chips/ttsky26d/686">
+      <rect
+        class="tile project"
+        data-addr="686"
+        x="110.4"
+        y="844.3899999999994"
+        width="161"
+        height="111.52"
+      >
+        <title><!--$-->tt_um_wokwi_478036932742578177 <!--$--></title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03a750">
+    <a href="/chips/ttsky26d/684">
+      <rect
+        class="tile project"
+        data-addr="684"
+        x="284.28000000000003"
+        y="844.3899999999994"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_478037039748756481 <!--$-->(Something Something
+          silicon chip)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03a760">
+    <a href="/chips/ttsky26d/682">
+      <rect
+        class="tile project"
+        data-addr="682"
+        x="458.16"
+        y="844.3899999999994"
+        width="161"
+        height="111.52"
+      >
+        <title><!--$-->tt_um_wokwi_478042985279383553 <!--$-->(XNOR RVK)</title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03a770">
+    <a href="/chips/ttsky26d/680">
+      <rect
+        class="tile project"
+        data-addr="680"
+        x="632.04"
+        y="844.3899999999994"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_478036927610842113 <!--$-->(Tiny Tapeout Logic
+          Gate)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03a780">
+    <a href="/chips/ttsky26d/678">
+      <rect
+        class="tile project"
+        data-addr="678"
+        x="805.92"
+        y="844.3899999999994"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_478037204062810113 <!--$-->(Tiny Tapeout Template
+          Copy Nikita)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03a790">
+    <a href="/chips/ttsky26d/676">
+      <rect
+        class="tile project"
+        data-addr="676"
+        x="979.8"
+        y="844.3899999999994"
+        width="161"
+        height="111.52"
+      >
+        <title><!--$-->tt_um_so_reire_logic_lock <!--$-->(Logic lock)</title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03a800">
+    <a href="/chips/ttsky26d/674">
+      <rect
+        class="tile project"
+        data-addr="674"
+        x="1153.6799999999998"
+        y="844.3899999999994"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_478043151738796033 <!--$-->(Random Counter First
+          Prototype)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03a810">
+    <a href="/chips/ttsky26d/672">
+      <rect
+        class="tile project"
+        data-addr="672"
+        x="1327.5599999999997"
+        y="844.3899999999994"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_478042268037466113 <!--$-->(Tiny Tapeout Template
+          Copy)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03a820">
+    <a href="/chips/ttsky26d/527">
+      <rect
+        class="tile project"
+        data-addr="527"
+        x="110.4"
+        y="3700.3899999999994"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_478039138791084033 <!--$-->(Tiny Tapeout Template
+          Copy)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03a830">
+    <a href="/chips/ttsky26d/525">
+      <rect
+        class="tile project"
+        data-addr="525"
+        x="284.28000000000003"
+        y="3700.3899999999994"
+        width="161"
+        height="111.52"
+      >
+        <title><!--$-->tt_um_wokwi_478036906126551041 <!--$--></title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03a840">
+    <a href="/chips/ttsky26d/523">
+      <rect
+        class="tile project"
+        data-addr="523"
+        x="458.16"
+        y="3700.3899999999994"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_surchechil_synth <!--$-->(8-Key Synthesizer)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03a850">
+    <a href="/chips/ttsky26d/521">
+      <rect
+        class="tile project"
+        data-addr="521"
+        x="632.04"
+        y="3700.3899999999994"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_478043455160104961 <!--$-->(Tiny Tapeout Template
+          Copy)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03a860">
+    <a href="/chips/ttsky26d/519">
+      <rect
+        class="tile project"
+        data-addr="519"
+        x="805.92"
+        y="3700.3899999999994"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_478043218042387457 <!--$-->(durucopy Copy)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03a870">
+    <a href="/chips/ttsky26d/517">
+      <rect
+        class="tile project"
+        data-addr="517"
+        x="979.8"
+        y="3700.3899999999994"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_478043215439819777 <!--$-->(first wokwi of
+          anatolian wildcats Copy)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03a880">
+    <a href="/chips/ttsky26d/515">
+      <rect
+        class="tile project"
+        data-addr="515"
+        x="1153.6799999999998"
+        y="3700.3899999999994"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_478039055652604929 <!--$-->(4bit adder)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03a890">
+    <a href="/chips/ttsky26d/513">
+      <rect
+        class="tile project"
+        data-addr="513"
+        x="1327.5599999999997"
+        y="3700.3899999999994"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_478038895761488897 <!--$-->(first logic circuit)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03a900">
+    <a href="/chips/ttsky26d/577">
+      <rect
+        class="tile project"
+        data-addr="577"
+        x="1676.24"
+        y="3700.3899999999994"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_478038774162269185 <!--$-->(Tiny Tapeout Demo)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03a910">
+    <a href="/chips/ttsky26d/579">
+      <rect
+        class="tile project"
+        data-addr="579"
+        x="1850.12"
+        y="3700.3899999999994"
+        width="161"
+        height="111.52"
+      >
+        <title><!--$-->tt_um_zarovs_nbody <!--$-->(Three-Body Gravity)</title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03a920">
+    <a href="/chips/ttsky26d/581">
+      <rect
+        class="tile project"
+        data-addr="581"
+        x="2024"
+        y="3700.3899999999994"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_478037038902554625 <!--$-->(Thomas' first Wokwi
+          design)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03a930">
+    <a href="/chips/ttsky26d/583">
+      <rect
+        class="tile project"
+        data-addr="583"
+        x="2197.88"
+        y="3700.3899999999994"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_478036840448956417
+          <!--$-->(markuss_k_pirmais_dizains)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03a940">
+    <a href="/chips/ttsky26d/585">
+      <rect
+        class="tile project"
+        data-addr="585"
+        x="2371.76"
+        y="3700.3899999999994"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_478038673447552001 <!--$-->(Calculator or
+          something like it)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03a950">
+    <a href="/chips/ttsky26d/587">
+      <rect
+        class="tile project"
+        data-addr="587"
+        x="2545.64"
+        y="3700.3899999999994"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_478038425613358081 <!--$-->(Tiny Tapeout Project)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03a960">
+    <a href="/chips/ttsky26d/589">
+      <rect
+        class="tile project"
+        data-addr="589"
+        x="2719.52"
+        y="3700.3899999999994"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_478043109964551169 <!--$-->(Milan's Binary to
+          Decimal converter)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03a970">
+    <a href="/chips/ttsky26d/591">
+      <rect
+        class="tile project"
+        data-addr="591"
+        x="2893.3999999999996"
+        y="3700.3899999999994"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_478036961347742721 <!--$-->(Chipathon design -IB)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03a980">
+    <a href="/chips/ttsky26d/430">
+      <rect
+        class="tile project"
+        data-addr="430"
+        x="110.4"
+        y="1415.5899999999992"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_478039519079320577 <!--$-->(Tiny Tapeout GDS
+          design)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03a990">
+    <a href="/chips/ttsky26d/428">
+      <rect
+        class="tile project"
+        data-addr="428"
+        x="284.28000000000003"
+        y="1415.5899999999992"
+        width="161"
+        height="111.52"
+      >
+        <title><!--$-->tt_um_supply_sense <!--$-->(VDDSense)</title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b1000">
+    <a href="/chips/ttsky26d/426">
+      <rect
+        class="tile project"
+        data-addr="426"
+        x="458.16"
+        y="1415.5899999999992"
+        width="161"
+        height="111.52"
+      >
+        <title><!--$-->tt_um_wokwi_478043632806772737 <!--$-->(logic)</title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b1010">
+    <a href="/chips/ttsky26d/707">
+      <rect
+        class="tile project"
+        data-addr="707"
+        x="1676.24"
+        y="3985.99"
+        width="334.88"
+        height="225.76"
+      >
+        <title>
+          <!--$-->tt_um_kyrylo_nazarevych_bpx1 <!--$-->(BPX-1 branch prediction
+          coprocessor)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b1020">
+    <a href="/chips/ttsky26d/131">
+      <rect
+        class="tile project"
+        data-addr="131"
+        x="1153.6799999999998"
+        y="2843.5899999999992"
+        width="161"
+        height="225.76"
+      >
+        <title>
+          <!--$-->tt_um_dzoniss1_game_paddle_and_ball <!--$-->(Tetris)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b1030">
+    <a href="/chips/ttsky26d/424">
+      <rect
+        class="tile project"
+        data-addr="424"
+        x="632.04"
+        y="1415.5899999999992"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_478036939583493121 <!--$-->(Lori Project)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b1040">
+    <a href="/chips/ttsky26d/422">
+      <rect
+        class="tile project"
+        data-addr="422"
+        x="805.92"
+        y="1415.5899999999992"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_sintijatretjaka_vga_paddle_ball <!--$-->(Arkanoid)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b1050">
+    <a href="/chips/ttsky26d/420">
+      <rect
+        class="tile project"
+        data-addr="420"
+        x="979.8"
+        y="1415.5899999999992"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_478043552421858305 <!--$-->(Tiny Tapeout Vlad
+          Chip)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b1060">
+    <a href="/chips/ttsky26d/418">
+      <rect
+        class="tile project"
+        data-addr="418"
+        x="1153.6799999999998"
+        y="1415.5899999999992"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_478037171260183553 <!--$-->(Chipathon wokwi chip)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b1070">
+    <a href="/chips/ttsky26d/416">
+      <rect
+        class="tile project"
+        data-addr="416"
+        x="1327.5599999999997"
+        y="1415.5899999999992"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_vga_example <!--$-->(F1 Reflex Precision Trainer)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b1080">
+    <a href="/chips/ttsky26d/015">
+      <rect
+        class="tile project"
+        data-addr="15"
+        x="110.4"
+        y="2557.9899999999993"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_478043680146855937 <!--$-->(shift-reg)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b1090">
+    <a href="/chips/ttsky26d/750">
+      <rect
+        class="tile project"
+        data-addr="750"
+        x="2545.64"
+        y="844.3899999999994"
+        width="508.76"
+        height="225.76"
+      >
+        <title><!--$-->tt_um_NTT_Core <!--$-->(SHA-3 Engine)</title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b1100">
+    <a href="/chips/ttsky26d/013">
+      <rect
+        class="tile project"
+        data-addr="13"
+        x="284.28000000000003"
+        y="2557.9899999999993"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_478044708451072001 <!--$-->(chipathon proj1)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b1110">
+    <a href="/chips/ttsky26d/011">
+      <rect
+        class="tile project"
+        data-addr="11"
+        x="458.16"
+        y="2557.9899999999993"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_478036986642552833 <!--$-->(Tiny Tapeout Template
+          Copy_Daniil)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b1120">
+    <a href="/chips/ttsky26d/009">
+      <rect
+        class="tile project"
+        data-addr="9"
+        x="632.04"
+        y="2557.9899999999993"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_478045464495575041 <!--$-->(Dzhuris_Counter_2)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b1130">
+    <a href="/chips/ttsky26d/007">
+      <rect
+        class="tile project"
+        data-addr="7"
+        x="805.92"
+        y="2557.9899999999993"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_478048769996161025 <!--$-->(My first chip)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b1140">
+    <a href="/chips/ttsky26d/005">
+      <rect
+        class="tile project"
+        data-addr="5"
+        x="979.8"
+        y="2557.9899999999993"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_478050669678730241 <!--$-->(Said AZErobot)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b1150">
+    <a href="/chips/ttsky26d/003">
+      <rect
+        class="tile project"
+        data-addr="3"
+        x="1153.6799999999998"
+        y="2557.9899999999993"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_478051494759391233 <!--$-->(Murad chip)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b1160">
+    <a href="/chips/ttsky26d/065">
+      <rect
+        class="tile project"
+        data-addr="65"
+        x="1676.24"
+        y="2557.9899999999993"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_478036993243342849 <!--$-->(Vlad's first Wokwi
+          design)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b1170">
+    <a href="/chips/ttsky26d/067">
+      <rect
+        class="tile project"
+        data-addr="67"
+        x="1850.12"
+        y="2557.9899999999993"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_478037026420301825 <!--$-->(A_Project_3,4,6)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b1180">
+    <a href="/chips/ttsky26d/069">
+      <rect
+        class="tile project"
+        data-addr="69"
+        x="2024"
+        y="2557.9899999999993"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_478046004567955457 <!--$-->(Tiny Tapeout Template
+          Copy)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b1190">
+    <a href="/chips/ttsky26d/071">
+      <rect
+        class="tile project"
+        data-addr="71"
+        x="2197.88"
+        y="2557.9899999999993"
+        width="161"
+        height="111.52"
+      >
+        <title><!--$-->tt_um_ervinsg_game_test <!--$-->(Grid chase)</title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b1200">
+    <a href="/chips/ttsky26d/073">
+      <rect
+        class="tile project"
+        data-addr="73"
+        x="2371.76"
+        y="2557.9899999999993"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_478045321881850881 <!--$-->(Tiny Tapeout - Ibrahim
+          Alizada)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b1210">
+    <a href="/chips/ttsky26d/934">
+      <rect
+        class="tile project"
+        data-addr="934"
+        x="805.92"
+        y="273.1899999999996"
+        width="682.64"
+        height="225.76"
+      >
+        <title>
+          <!--$-->tt_um_vanessa_riscv <!--$-->(RISC-V 32-bit Single-Cycle)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b1220">
+    <a href="/chips/ttsky26d/711">
+      <rect
+        class="tile project"
+        data-addr="711"
+        x="2024"
+        y="3985.99"
+        width="334.88"
+        height="225.76"
+      >
+        <title>
+          <!--$-->tt_um_nubavocadofarmer_systolic_tpu <!--$-->(2x2 Systolic TPU)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b1230">
+    <a href="/chips/ttsky26d/075">
+      <rect
+        class="tile project"
+        data-addr="75"
+        x="2545.64"
+        y="2557.9899999999993"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_478140301155680257 <!--$-->(Binary Counter)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b1240">
+    <a href="/chips/ttsky26d/077">
+      <rect
+        class="tile project"
+        data-addr="77"
+        x="2719.52"
+        y="2557.9899999999993"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_mpriede_moonlight_sonata_player_vga <!--$-->(Moonlight
+          Sonata player (VGA))
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b1250">
+    <a href="/chips/ttsky26d/518">
+      <rect
+        class="tile project analog"
+        data-addr="518"
+        x="805.92"
+        y="3414.7899999999995"
+        width="161"
+        height="225.76"
+      >
+        <title><!--$-->tt_um_ICHIKEN_SARADC <!--$-->(ICHIKEN's SAR-ADC)</title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b1260">
+    <a href="/chips/ttsky26d/079">
+      <rect
+        class="tile project"
+        data-addr="79"
+        x="2893.3999999999996"
+        y="2557.9899999999993"
+        width="161"
+        height="111.52"
+      >
+        <title><!--$-->tt_um_richardvarens_maze <!--$-->(VGA Maze)</title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b1270">
+    <a href="/chips/ttsky26d/488">
+      <rect
+        class="tile project analog"
+        data-addr="488"
+        x="2197.88"
+        y="1415.5899999999992"
+        width="334.88"
+        height="225.76"
+      >
+        <title><!--$-->tt_um_autocomp <!--$-->(autocomp)</title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b1280">
+    <a href="/chips/ttsky26d/129">
+      <rect
+        class="tile project"
+        data-addr="129"
+        x="1327.5599999999997"
+        y="2843.5899999999992"
+        width="161"
+        height="225.76"
+      >
+        <title>
+          <!--$-->tt_um_syverh_spi_mac <!--$-->(SPI int8 dot-product
+          accelerator)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b1290">
+    <a href="/chips/ttsky26d/267">
+      <rect
+        class="tile project analog"
+        data-addr="267"
+        x="458.16"
+        y="3129.1899999999996"
+        width="334.88"
+        height="225.76"
+      >
+        <title><!--$-->tt_um_ktm0228_opamp_trim <!--$-->(trimmed op-amp)</title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b1300">
+    <a href="/chips/ttsky26d/679">
+      <rect
+        class="tile project"
+        data-addr="679"
+        x="805.92"
+        y="558.789999999999"
+        width="682.64"
+        height="225.76"
+      >
+        <title>
+          <!--$-->tt_um_gregac_tiny_nn <!--$-->(Tiny Neural Network Accelerator)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b1310">
+    <a href="/chips/ttsky26d/495">
+      <rect
+        class="tile project"
+        data-addr="495"
+        x="2545.64"
+        y="1129.9899999999993"
+        width="508.76"
+        height="225.76"
+      >
+        <title>
+          <!--$-->tt_um_gigeresk_mocarabe <!--$-->(Mocarabe: a programmable
+          time-multiplexed CGRA)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b1320">
+    <a href="/chips/ttsky26d/992">
+      <rect
+        class="tile project"
+        data-addr="992"
+        x="1676.24"
+        y="273.1899999999996"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_siameee_alu <!--$-->(32-bit 8-Operation ALU)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b1330">
+    <a href="/chips/ttsky26d/234">
+      <rect
+        class="tile project"
+        data-addr="234"
+        x="1676.24"
+        y="1986.7899999999995"
+        width="1030.4"
+        height="511.36"
+      >
+        <title>
+          <!--$-->tt_um_pettit_lisa <!--$-->(LISA Microcontroller with TTLC (Ver
+          3))
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b1340">
+    <a href="/chips/ttsky26d/994">
+      <rect
+        class="tile project"
+        data-addr="994"
+        x="1850.12"
+        y="273.1899999999996"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_florianmodel_entropy_probe <!--$-->(Physical entropy
+          measurement probe)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b1350">
+    <a href="/chips/ttsky26d/996">
+      <rect
+        class="tile project"
+        data-addr="996"
+        x="2024"
+        y="273.1899999999996"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_478885686308451329 <!--$-->(Tiny Tapeout simple
+          4-bit adder)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b1360">
+    <a href="/chips/ttsky26d/998">
+      <rect
+        class="tile project"
+        data-addr="998"
+        x="2197.88"
+        y="273.1899999999996"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_deterministe_MariusL00 <!--$-->(Deterministe 3x3 -
+          Strict Logic)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b1370">
+    <a href="/chips/ttsky26d/1000">
+      <rect
+        class="tile project"
+        data-addr="1000"
+        x="2371.76"
+        y="273.1899999999996"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_npu_MariusL00 <!--$-->(TinyNPU 3x3 - Educational)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b1380">
+    <a href="/chips/ttsky26d/1002">
+      <rect
+        class="tile project"
+        data-addr="1002"
+        x="2545.64"
+        y="273.1899999999996"
+        width="161"
+        height="111.52"
+      >
+        <title><!--$-->tt_um_jlcabral_tinyhash_8 <!--$-->(TinyHash-8)</title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b1390">
+    <a href="/chips/ttsky26d/715">
+      <rect
+        class="tile project"
+        data-addr="715"
+        x="2371.76"
+        y="3985.99"
+        width="334.88"
+        height="225.76"
+      >
+        <title>
+          <!--$-->tt_um_tmcdonagh_guitar_pedal <!--$-->(Silicon Guitar Pedal)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b1400">
+    <a href="/chips/ttsky26d/1004">
+      <rect
+        class="tile project"
+        data-addr="1004"
+        x="2719.52"
+        y="273.1899999999996"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_pwrgovx <!--$-->(PwrGov-X: Telemetry-Driven Power
+          Governor)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b1410">
+    <a href="/chips/ttsky26d/558">
+      <rect
+        class="tile project"
+        data-addr="558"
+        x="110.4"
+        y="1129.9899999999993"
+        width="508.76"
+        height="225.76"
+      >
+        <title><!--$-->tt_um_mattvenn_tron <!--$-->(Tron)</title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b1420">
+    <a href="/chips/ttsky26d/1006">
+      <rect
+        class="tile project"
+        data-addr="1006"
+        x="2893.3999999999996"
+        y="273.1899999999996"
+        width="161"
+        height="111.52"
+      >
+        <title><!--$-->tt_um_repellant_gen <!--$-->(Frequeny generator)</title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b1430">
+    <a href="/chips/ttsky26d/910">
+      <rect
+        class="tile project"
+        data-addr="910"
+        x="110.4"
+        y="4385.83"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_trip_accelerator <!--$-->(TRIP Sparse Dot-Product
+          Accelerator (1x1))
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b1440">
+    <a href="/chips/ttsky26d/908">
+      <rect
+        class="tile project"
+        data-addr="908"
+        x="284.28000000000003"
+        y="4385.83"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_int4_matrix_multiplier <!--$-->(Resource-Shared 4x4 INT4
+          Matrix Multiplier)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b1450">
+    <a href="/chips/ttsky26d/906">
+      <rect
+        class="tile project"
+        data-addr="906"
+        x="458.16"
+        y="4385.83"
+        width="161"
+        height="111.52"
+      >
+        <title><!--$-->tt_um_sahil_qspi_sram <!--$-->(QSPI_SRAM)</title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b1460">
+    <a href="/chips/ttsky26d/904">
+      <rect
+        class="tile project"
+        data-addr="904"
+        x="632.04"
+        y="4385.83"
+        width="161"
+        height="111.52"
+      >
+        <title><!--$-->tt_um_ternara_tau_seed <!--$-->(Ternara tau seed)</title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b1470">
+    <a href="/chips/ttsky26d/902">
+      <rect
+        class="tile project"
+        data-addr="902"
+        x="805.92"
+        y="4385.83"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_479138492474757121 <!--$-->(Uri's 2 bit counter)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b1480">
+    <a href="/chips/ttsky26d/719">
+      <rect
+        class="tile project"
+        data-addr="719"
+        x="2719.52"
+        y="3985.99"
+        width="334.88"
+        height="225.76"
+      >
+        <title>
+          <!--$-->tt_um_pcm_ternary_mlp <!--$-->(Ternary MLP Inference Tile)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b1490">
+    <a href="/chips/ttsky26d/193">
+      <rect
+        class="tile project"
+        data-addr="193"
+        x="1676.24"
+        y="2843.5899999999992"
+        width="161"
+        height="225.76"
+      >
+        <title>
+          <!--$-->tt_um_pcm_bigint <!--$-->(128-bit Bit-Serial Integer
+          Accumulator)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b1500">
+    <a href="/chips/ttsky26d/900">
+      <rect
+        class="tile project"
+        data-addr="900"
+        x="979.8"
+        y="4385.83"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_479214376021836801 <!--$-->(My First Tiny Tape out
+          - AND Gate)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b1510">
+    <a href="/chips/ttsky26d/898">
+      <rect
+        class="tile project"
+        data-addr="898"
+        x="1153.6799999999998"
+        y="4385.83"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_cordic_dsp <!--$-->(ReCORDIC: Reconfigurable CORDIC +
+          FIR/IIR DSP)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b1520">
+    <a href="/chips/ttsky26d/195">
+      <rect
+        class="tile project"
+        data-addr="195"
+        x="1850.12"
+        y="2843.5899999999992"
+        width="161"
+        height="225.76"
+      >
+        <title>
+          <!--$-->tt_um_markgarnold_lnsalu <!--$-->(LNS ALU compatible with
+          RISC-V)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b1530">
+    <a href="/chips/ttsky26d/197">
+      <rect
+        class="tile project"
+        data-addr="197"
+        x="2024"
+        y="2843.5899999999992"
+        width="161"
+        height="225.76"
+      >
+        <title>
+          <!--$-->tt_um_cl_hw_silicon_fft16 <!--$-->(16-point streaming FFT with
+          OFDM symbol timing)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b1540">
+    <a href="/chips/ttsky26d/302">
+      <rect
+        class="tile project"
+        data-addr="302"
+        x="110.4"
+        y="1701.1899999999996"
+        width="334.88"
+        height="225.76"
+      >
+        <title><!--$-->tt_um_toxicfox_phoenix <!--$-->(Phoenix-v2)</title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b1550">
+    <a href="/chips/ttsky26d/896">
+      <rect
+        class="tile project"
+        data-addr="896"
+        x="1327.5599999999997"
+        y="4385.83"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_479633362230032385 <!--$-->(TT TA-SC timing tests)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b1560">
+    <a href="/chips/ttsky26d/552">
+      <rect
+        class="tile project"
+        data-addr="552"
+        x="632.04"
+        y="1129.9899999999993"
+        width="508.76"
+        height="225.76"
+      >
+        <title>
+          <!--$-->tt_um_talivick_digit_reader <!--$-->(INT8 systolic array
+          coprocessor with on-chip learning and a touch LCD)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b1570">
+    <a href="/chips/ttsky26d/960">
+      <rect
+        class="tile project"
+        data-addr="960"
+        x="1676.24"
+        y="4385.83"
+        width="161"
+        height="111.52"
+      >
+        <title><!--$-->tt_um_wokwi_445109034894292993 <!--$-->(Core64)</title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b1580">
+    <a href="/chips/ttsky26d/199">
+      <rect
+        class="tile project"
+        data-addr="199"
+        x="2197.88"
+        y="2843.5899999999992"
+        width="161"
+        height="225.76"
+      >
+        <title>
+          <!--$-->tt_um_millerresearch_descrypt <!--$-->(DEScrypt: DES
+          encryption and decryption)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b1590">
+    <a href="/chips/ttsky26d/655">
+      <rect
+        class="tile project"
+        data-addr="655"
+        x="110.4"
+        y="3985.99"
+        width="508.76"
+        height="225.76"
+      >
+        <title>
+          <!--$-->tt_um_fppic <!--$-->(Four Protocol Peripheral Interface Chip
+          (FPPIC))
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b1600">
+    <a href="/chips/ttsky26d/962">
+      <rect
+        class="tile project"
+        data-addr="962"
+        x="1850.12"
+        y="4385.83"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_vga_kfl_slHyp <!--$-->(Salto al hiperespacio)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b1610">
+    <a href="/chips/ttsky26d/964">
+      <rect
+        class="tile project"
+        data-addr="964"
+        x="2024"
+        y="4385.83"
+        width="161"
+        height="111.52"
+      >
+        <title><!--$-->tt_um_pablojlm_zenith <!--$-->(Zenith-Core)</title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b1620">
+    <a href="/chips/ttsky26d/966">
+      <rect
+        class="tile project"
+        data-addr="966"
+        x="2197.88"
+        y="4385.83"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_stary_dragonsharkwolf_fcontrol <!--$-->(FControl)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b1630">
+    <a href="/chips/ttsky26d/968">
+      <rect
+        class="tile project"
+        data-addr="968"
+        x="2371.76"
+        y="4385.83"
+        width="161"
+        height="111.52"
+      >
+        <title><!--$-->tt_um_vga_diiegofp <!--$-->(VGA Moving Logo)</title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b1640">
+    <a href="/chips/ttsky26d/970">
+      <rect
+        class="tile project"
+        data-addr="970"
+        x="2545.64"
+        y="4385.83"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_aveliz_vendingmachine <!--$-->(Vending Machine Control)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b1650">
+    <a href="/chips/ttsky26d/516">
+      <rect
+        class="tile project analog"
+        data-addr="516"
+        x="979.8"
+        y="3414.7899999999995"
+        width="334.88"
+        height="225.76"
+      >
+        <title><!--$-->tt_um_analog_ic_bg_26 <!--$-->(Analog Bandgap)</title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b1660">
+    <a href="/chips/ttsky26d/201">
+      <rect
+        class="tile project"
+        data-addr="201"
+        x="2371.76"
+        y="2843.5899999999992"
+        width="161"
+        height="225.76"
+      >
+        <title>
+          <!--$-->tt_um_rj_gift <!--$-->(GIFT-64 Lightweight Block Cipher)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b1670">
+    <a href="/chips/ttsky26d/203">
+      <rect
+        class="tile project"
+        data-addr="203"
+        x="2545.64"
+        y="2843.5899999999992"
+        width="161"
+        height="225.76"
+      >
+        <title>
+          <!--$-->tt_um_rj_present <!--$-->(PRESENT-80 Lightweight Block Cipher)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b1680">
+    <a href="/chips/ttsky26d/205">
+      <rect
+        class="tile project"
+        data-addr="205"
+        x="2719.52"
+        y="2843.5899999999992"
+        width="161"
+        height="225.76"
+      >
+        <title>
+          <!--$-->tt_um_rj_simon <!--$-->(SIMON 128/128 bit-serial block cipher)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b1690">
+    <a href="/chips/ttsky26d/972">
+      <rect
+        class="tile project"
+        data-addr="972"
+        x="2719.52"
+        y="4385.83"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_479982572339554305 <!--$-->(Joseph's first Wokwi
+          design - SC26)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b1700">
+    <a href="/chips/ttsky26d/974">
+      <rect
+        class="tile project"
+        data-addr="974"
+        x="2893.3999999999996"
+        y="4385.83"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_479985668941097985 <!--$-->(Tiny Tapeout Workshop
+          HVz)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b1710">
+    <a href="/chips/ttsky26d/047">
+      <rect
+        class="tile project"
+        data-addr="47"
+        x="110.4"
+        y="2101.0299999999993"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_adamchilders_bouncy_cat <!--$-->(Bouncy Cat)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b1720">
+    <a href="/chips/ttsky26d/045">
+      <rect
+        class="tile project"
+        data-addr="45"
+        x="284.28000000000003"
+        y="2101.0299999999993"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_479985645701501953 <!--$-->(Tiny Tapeout Template
+          Copy)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b1730">
+    <a href="/chips/ttsky26d/043">
+      <rect
+        class="tile project"
+        data-addr="43"
+        x="458.16"
+        y="2101.0299999999993"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_479982211910382593 <!--$-->(nyancat-player)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b1740">
+    <a href="/chips/ttsky26d/041">
+      <rect
+        class="tile project"
+        data-addr="41"
+        x="632.04"
+        y="2101.0299999999993"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_479982436927475713 <!--$-->(Tiny Tapeout - 7seg
+          dice)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b1750">
+    <a href="/chips/ttsky26d/039">
+      <rect
+        class="tile project"
+        data-addr="39"
+        x="805.92"
+        y="2101.0299999999993"
+        width="161"
+        height="111.52"
+      >
+        <title><!--$-->tt_um_wokwi_479985299307507713 <!--$-->(prn13)</title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b1760">
+    <a href="/chips/ttsky26d/037">
+      <rect
+        class="tile project"
+        data-addr="37"
+        x="979.8"
+        y="2101.0299999999993"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_479980686722843649 <!--$-->(Ido first Wokwi
+          design)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b1770">
+    <a href="/chips/ttsky26d/035">
+      <rect
+        class="tile project"
+        data-addr="35"
+        x="1153.6799999999998"
+        y="2101.0299999999993"
+        width="161"
+        height="111.52"
+      >
+        <title><!--$-->tt_um_tiny_escape_room <!--$-->(Tiny Escape Room)</title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b1780">
+    <a href="/chips/ttsky26d/033">
+      <rect
+        class="tile project"
+        data-addr="33"
+        x="1327.5599999999997"
+        y="2101.0299999999993"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_479983652965408769 <!--$-->(Tiny Tapeout First
+          Project)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b1790">
+    <a href="/chips/ttsky26d/448">
+      <rect
+        class="tile project"
+        data-addr="448"
+        x="1676.24"
+        y="3243.4299999999994"
+        width="161"
+        height="111.52"
+      >
+        <title><!--$-->tt_um_johnzzhang_prism <!--$-->(Prism)</title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b1800">
+    <a href="/chips/ttsky26d/450">
+      <rect
+        class="tile project"
+        data-addr="450"
+        x="1850.12"
+        y="3243.4299999999994"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_479986606136461313 <!--$-->(Tiny Tapeout
+          Template-Loibingdorfer_s_hegde)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b1810">
+    <a href="/chips/ttsky26d/452">
+      <rect
+        class="tile project"
+        data-addr="452"
+        x="2024"
+        y="3243.4299999999994"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_479980845635608577 <!--$-->(Wokwi_V1_design)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b1820">
+    <a href="/chips/ttsky26d/454">
+      <rect
+        class="tile project"
+        data-addr="454"
+        x="2197.88"
+        y="3243.4299999999994"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_stass_scheme78 <!--$-->(Scheme-78: the 1978 MIT SIMPLE
+          Lisp processor)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b1830">
+    <a href="/chips/ttsky26d/456">
+      <rect
+        class="tile project"
+        data-addr="456"
+        x="2371.76"
+        y="3243.4299999999994"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_479986781939685377 <!--$-->(7-segment "Tiny
+          Tapeout" display (tt07) Copy (2))
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b1840">
+    <a href="/chips/ttsky26d/458">
+      <rect
+        class="tile project"
+        data-addr="458"
+        x="2545.64"
+        y="3243.4299999999994"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_479981089969591297 <!--$-->(Leaky
+          Integrate-and-Fire Neuron)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b1850">
+    <a href="/chips/ttsky26d/460">
+      <rect
+        class="tile project"
+        data-addr="460"
+        x="2719.52"
+        y="3243.4299999999994"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_479980961736058881 <!--$-->(Tiny Tapeout Template
+          Copy)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b1860">
+    <a href="/chips/ttsky26d/462">
+      <rect
+        class="tile project"
+        data-addr="462"
+        x="2893.3999999999996"
+        y="3243.4299999999994"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_479980512638218241 <!--$-->(mwoz Tiny Tapeout)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b1870">
+    <a href="/chips/ttsky26d/559">
+      <rect
+        class="tile project"
+        data-addr="559"
+        x="110.4"
+        y="958.6299999999993"
+        width="161"
+        height="111.52"
+      >
+        <title><!--$-->tt_um_hack_cpu <!--$-->(Kuba Hack CPU clone)</title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b1880">
+    <a href="/chips/ttsky26d/557">
+      <rect
+        class="tile project"
+        data-addr="557"
+        x="284.28000000000003"
+        y="958.6299999999993"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_chickenwhisperer_bb5 <!--$-->(Busy Beaver 5)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b1890">
+    <a href="/chips/ttsky26d/555">
+      <rect
+        class="tile project"
+        data-addr="555"
+        x="458.16"
+        y="958.6299999999993"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_479978581726129153 <!--$-->(Wren's Tiny Tapeout)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b1900">
+    <a href="/chips/ttsky26d/553">
+      <rect
+        class="tile project"
+        data-addr="553"
+        x="632.04"
+        y="958.6299999999993"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_jadonk_boris_minsky <!--$-->(Minsky Machine
+          (bbb.io/minsky))
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b1910">
+    <a href="/chips/ttsky26d/551">
+      <rect
+        class="tile project"
+        data-addr="551"
+        x="805.92"
+        y="958.6299999999993"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_413387186248679425 <!--$-->(Drew's First Wokwi
+          Design)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b1920">
+    <a href="/chips/ttsky26d/227">
+      <rect
+        class="tile project analog"
+        data-addr="227"
+        x="1850.12"
+        y="1701.1899999999996"
+        width="161"
+        height="225.76"
+      >
+        <title>
+          <!--$-->tt_um_shriharinarayan_sar_adc <!--$-->(8-bit SAR ADC)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b1930">
+    <a href="/chips/ttsky26d/298">
+      <rect
+        class="tile project"
+        data-addr="298"
+        x="458.16"
+        y="1701.1899999999996"
+        width="334.88"
+        height="225.76"
+      >
+        <title>
+          <!--$-->tt_um_stass_scheme79 <!--$-->(Scheme-79: the 1979 MIT Lisp
+          chip)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b1940">
+    <a href="/chips/ttsky26d/207">
+      <rect
+        class="tile project"
+        data-addr="207"
+        x="2893.3999999999996"
+        y="2843.5899999999992"
+        width="161"
+        height="225.76"
+      >
+        <title>
+          <!--$-->tt_um_kaursome10_run_nn <!--$-->(BWSI bASICs MNIST NN)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b1950">
+    <a href="/chips/ttsky26d/271">
+      <rect
+        class="tile project analog"
+        data-addr="271"
+        x="110.4"
+        y="3129.1899999999996"
+        width="334.88"
+        height="225.76"
+      >
+        <title>
+          <!--$-->tt_um_p_sensing_ANG <!--$-->(P-Sensing Analog Circuit)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b1960">
+    <a href="/chips/ttsky26d/549">
+      <rect
+        class="tile project"
+        data-addr="549"
+        x="979.8"
+        y="958.6299999999993"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_jeffadickson_tinytmr <!--$-->(TinyTMR: fault-injectable
+          triple modular redundant I/O)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b1970">
+    <a href="/chips/ttsky26d/547">
+      <rect
+        class="tile project"
+        data-addr="547"
+        x="1153.6799999999998"
+        y="958.6299999999993"
+        width="161"
+        height="111.52"
+      >
+        <title><!--$-->tt_um_hale_attn_scorer <!--$-->(Attention Scorer)</title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b1980">
+    <a href="/chips/ttsky26d/545">
+      <rect
+        class="tile project"
+        data-addr="545"
+        x="1327.5599999999997"
+        y="958.6299999999993"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_480322745306619905 <!--$-->(Vaccine vial heat
+          monitor)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b1990">
+    <a href="/chips/ttsky26d/654">
+      <rect
+        class="tile project"
+        data-addr="654"
+        x="110.4"
+        y="3814.6299999999997"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_brago_pomodoro <!--$-->(VGA Pomodoro Timmer)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b2000">
+    <a href="/chips/ttsky26d/652">
+      <rect
+        class="tile project"
+        data-addr="652"
+        x="284.28000000000003"
+        y="3814.6299999999997"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_480327772005238785 <!--$-->(Configurable Digital
+          Password Lock)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b2010">
+    <a href="/chips/ttsky26d/650">
+      <rect
+        class="tile project"
+        data-addr="650"
+        x="458.16"
+        y="3814.6299999999997"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_lmdp0411_motor_ctrl <!--$-->(Controlador de Motor con
+          Encoder en cuadratura 4X)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b2020">
+    <a href="/chips/ttsky26d/648">
+      <rect
+        class="tile project"
+        data-addr="648"
+        x="632.04"
+        y="3814.6299999999997"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_JimeRivera_tt_um_mi_proyecto <!--$-->(tt_um_mi_proyecto)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b2030">
+    <a href="/chips/ttsky26d/646">
+      <rect
+        class="tile project"
+        data-addr="646"
+        x="805.92"
+        y="3814.6299999999997"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_480368365343888385 <!--$-->(MORSE_TRANSLATER)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b2040">
+    <a href="/chips/ttsky26d/644">
+      <rect
+        class="tile project"
+        data-addr="644"
+        x="979.8"
+        y="3814.6299999999997"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_480341348151312385 <!--$-->(Tiny Tapeout Template
+          - Solar Panel Project rev2)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b2050">
+    <a href="/chips/ttsky26d/642">
+      <rect
+        class="tile project"
+        data-addr="642"
+        x="1153.6799999999998"
+        y="3814.6299999999997"
+        width="161"
+        height="111.52"
+      >
+        <title><!--$-->tt_um_peterm_weebiano <!--$-->(Weeb-iano)</title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b2060">
+    <a href="/chips/ttsky26d/640">
+      <rect
+        class="tile project"
+        data-addr="640"
+        x="1327.5599999999997"
+        y="3814.6299999999997"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_480337892997339137 <!--$-->(Elevator Controller)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b2070">
+    <a href="/chips/ttsky26d/704">
+      <rect
+        class="tile project"
+        data-addr="704"
+        x="1676.24"
+        y="3814.6299999999997"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_sparkypaz_viterbi <!--$-->(Viterbi decoder 8 states)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b2080">
+    <a href="/chips/ttsky26d/706">
+      <rect
+        class="tile project"
+        data-addr="706"
+        x="1850.12"
+        y="3814.6299999999997"
+        width="161"
+        height="111.52"
+      >
+        <title><!--$-->tt_um_wokwi_480339851441967105 <!--$-->(MedAlert)</title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b2090">
+    <a href="/chips/ttsky26d/708">
+      <rect
+        class="tile project"
+        data-addr="708"
+        x="2024"
+        y="3814.6299999999997"
+        width="161"
+        height="111.52"
+      >
+        <title><!--$-->tt_um_emerson_pepa <!--$-->(PEPA)</title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b2100">
+    <a href="/chips/ttsky26d/710">
+      <rect
+        class="tile project"
+        data-addr="710"
+        x="2197.88"
+        y="3814.6299999999997"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_480341489261360129 <!--$-->(IEEE Erick Gonzalez)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b2110">
+    <a href="/chips/ttsky26d/712">
+      <rect
+        class="tile project"
+        data-addr="712"
+        x="2371.76"
+        y="3814.6299999999997"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_480341879231024129 <!--$-->(Project 1)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b2120">
+    <a href="/chips/ttsky26d/714">
+      <rect
+        class="tile project"
+        data-addr="714"
+        x="2545.64"
+        y="3814.6299999999997"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_480322171653539841 <!--$-->(Erick´s first wowki
+          design)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b2130">
+    <a href="/chips/ttsky26d/716">
+      <rect
+        class="tile project"
+        data-addr="716"
+        x="2719.52"
+        y="3814.6299999999997"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_480327812501259265 <!--$-->(SOMOS GALILEO )
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b2140">
+    <a href="/chips/ttsky26d/718">
+      <rect
+        class="tile project"
+        data-addr="718"
+        x="2893.3999999999996"
+        y="3814.6299999999997"
+        width="161"
+        height="111.52"
+      >
+        <title><!--$-->tt_um_pwmGen <!--$-->(PWM Generator)</title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b2150">
+    <a href="/chips/ttsky26d/303">
+      <rect
+        class="tile project"
+        data-addr="303"
+        x="110.4"
+        y="1529.8299999999997"
+        width="161"
+        height="111.52"
+      >
+        <title><!--$-->tt_um_wokwi_482143790097210369 <!--$-->(Motor)</title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b2160">
+    <a href="/chips/ttsky26d/301">
+      <rect
+        class="tile project"
+        data-addr="301"
+        x="284.28000000000003"
+        y="1529.8299999999997"
+        width="161"
+        height="111.52"
+      >
+        <title><!--$-->tt_um_alexandersactic_spi <!--$-->(FSM SPI)</title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b2170">
+    <a href="/chips/ttsky26d/299">
+      <rect
+        class="tile project"
+        data-addr="299"
+        x="458.16"
+        y="1529.8299999999997"
+        width="161"
+        height="111.52"
+      >
+        <title><!--$-->tt_um_cesarJHF_CalcuChiquita <!--$-->(Laprueba)</title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b2180">
+    <a href="/chips/ttsky26d/297">
+      <rect
+        class="tile project"
+        data-addr="297"
+        x="632.04"
+        y="1529.8299999999997"
+        width="161"
+        height="111.52"
+      >
+        <title><!--$-->tt_um_wokwi_480322479285932033 <!--$--></title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b2190">
+    <a href="/chips/ttsky26d/295">
+      <rect
+        class="tile project"
+        data-addr="295"
+        x="805.92"
+        y="1529.8299999999997"
+        width="161"
+        height="111.52"
+      >
+        <title><!--$-->tt_um_axelazo_tetris <!--$-->(Tetris)</title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b2200">
+    <a href="/chips/ttsky26d/293">
+      <rect
+        class="tile project"
+        data-addr="293"
+        x="979.8"
+        y="1529.8299999999997"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_480322247263234049 <!--$-->(Alejandro’s first
+          Wokwi design)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b2210">
+    <a href="/chips/ttsky26d/291">
+      <rect
+        class="tile project"
+        data-addr="291"
+        x="1153.6799999999998"
+        y="1529.8299999999997"
+        width="161"
+        height="111.52"
+      >
+        <title><!--$-->tt_um_wokwi_480343326236850177 <!--$-->(prueba)</title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b2220">
+    <a href="/chips/ttsky26d/289">
+      <rect
+        class="tile project"
+        data-addr="289"
+        x="1327.5599999999997"
+        y="1529.8299999999997"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_480401624547774465 <!--$-->(Juan Proyect 2)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b2230">
+    <a href="/chips/ttsky26d/142">
+      <rect
+        class="tile project"
+        data-addr="142"
+        x="110.4"
+        y="2672.229999999999"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_480363877961503745 <!--$-->(aviationjose)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b2240">
+    <a href="/chips/ttsky26d/140">
+      <rect
+        class="tile project"
+        data-addr="140"
+        x="284.28000000000003"
+        y="2672.229999999999"
+        width="161"
+        height="111.52"
+      >
+        <title><!--$-->tt_um_diego_barillas <!--$-->(Discos giratorios)</title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b2250">
+    <a href="/chips/ttsky26d/138">
+      <rect
+        class="tile project"
+        data-addr="138"
+        x="458.16"
+        y="2672.229999999999"
+        width="161"
+        height="111.52"
+      >
+        <title><!--$-->tt_um_jfcolmenarest_jfct <!--$-->(jfct)</title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b2260">
+    <a href="/chips/ttsky26d/136">
+      <rect
+        class="tile project"
+        data-addr="136"
+        x="632.04"
+        y="2672.229999999999"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_480343128405120001 <!--$-->(Diseño1 Jostyne en
+          Woki Copy (2))
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b2270">
+    <a href="/chips/ttsky26d/134">
+      <rect
+        class="tile project"
+        data-addr="134"
+        x="805.92"
+        y="2672.229999999999"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_480431450556273665 <!--$-->(Conversor_BCD)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b2280">
+    <a href="/chips/ttsky26d/259">
+      <rect
+        class="tile project analog"
+        data-addr="259"
+        x="1153.6799999999998"
+        y="3129.1899999999996"
+        width="161"
+        height="225.76"
+      >
+        <title>
+          <!--$-->tt_um_mattvenn_r2r_dac_3v3 <!--$-->(Analog 8 bit 3.3v R2R DAC)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b2290">
+    <a href="/chips/ttsky26d/522">
+      <rect
+        class="tile project analog"
+        data-addr="522"
+        x="458.16"
+        y="3414.7899999999995"
+        width="161"
+        height="225.76"
+      >
+        <title><!--$-->tt_um_atc <!--$-->(analog-to-time converter)</title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b2300">
+    <a href="/chips/ttsky26d/294">
+      <rect
+        class="tile project"
+        data-addr="294"
+        x="805.92"
+        y="1701.1899999999996"
+        width="334.88"
+        height="225.76"
+      >
+        <title><!--$-->tt_um_cnn_accel <!--$-->(CNN IM2COL accelerator)</title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b2310">
+    <a href="/chips/ttsky26d/132">
+      <rect
+        class="tile project"
+        data-addr="132"
+        x="979.8"
+        y="2672.229999999999"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_crissag53_cpu4 <!--$-->(4-bit Mini Processor)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b2320">
+    <a href="/chips/ttsky26d/263">
+      <rect
+        class="tile project analog"
+        data-addr="263"
+        x="805.92"
+        y="3129.1899999999996"
+        width="161"
+        height="225.76"
+      >
+        <title><!--$-->tt_um_b2b <!--$-->(Band to band filter)</title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b2330">
+    <a href="/chips/ttsky26d/942">
+      <rect
+        class="tile project"
+        data-addr="942"
+        x="110.4"
+        y="273.1899999999996"
+        width="682.64"
+        height="511.36"
+      >
+        <title>
+          <!--$-->tt_um_alfadelta10010_alphaone_soc <!--$-->(AlphaOneSoC)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b2340">
+    <a href="/chips/ttsky26d/261">
+      <rect
+        class="tile project analog"
+        data-addr="261"
+        x="979.8"
+        y="3129.1899999999996"
+        width="161"
+        height="225.76"
+      >
+        <title>
+          <!--$-->tt_um_chiranjitpatel_sar_adc <!--$-->(Bandgap-referenced 8-bit
+          SAR ADC + temperature sensor)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b2350">
+    <a href="/chips/ttsky26d/290">
+      <rect
+        class="tile project"
+        data-addr="290"
+        x="1153.6799999999998"
+        y="1701.1899999999996"
+        width="334.88"
+        height="225.76"
+      >
+        <title><!--$-->tt_um_pchri03_imp_soc <!--$-->(Imp SoC)</title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b2360">
+    <a href="/chips/ttsky26d/463">
+      <rect
+        class="tile project"
+        data-addr="463"
+        x="1676.24"
+        y="3414.7899999999995"
+        width="1378.16"
+        height="225.76"
+      >
+        <title>
+          <!--$-->tt_um_ShSi333_ta_wnn <!--$-->(Protein secondary structure WNN
+          with on-chip Tsetlin learning)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b2370">
+    <a href="/chips/ttsky26d/130">
+      <rect
+        class="tile project"
+        data-addr="130"
+        x="1153.6799999999998"
+        y="2672.229999999999"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_480058974335861761 <!--$-->(iSD MD 2026)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b2380">
+    <a href="/chips/ttsky26d/128">
+      <rect
+        class="tile project"
+        data-addr="128"
+        x="1327.5599999999997"
+        y="2672.229999999999"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_mihail_ivan_ov_multiply_accumulate_mac_unit
+          <!--$-->(Multiply-Accumulate (MAC) unit)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b2390">
+    <a href="/chips/ttsky26d/490">
+      <rect
+        class="tile project analog"
+        data-addr="490"
+        x="2545.64"
+        y="1415.5899999999992"
+        width="161"
+        height="225.76"
+      >
+        <title><!--$-->tt_um_regulated_pump <!--$-->(Pump_doubler)</title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b2400">
+    <a href="/chips/ttsky26d/480">
+      <rect
+        class="tile project analog"
+        data-addr="480"
+        x="1676.24"
+        y="1415.5899999999992"
+        width="161"
+        height="225.76"
+      >
+        <title>
+          <!--$-->tt_um_wereng_analog_2x2 <!--$-->(smartDense-tt-1a)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b2410">
+    <a href="/chips/ttsky26d/192">
+      <rect
+        class="tile project"
+        data-addr="192"
+        x="1676.24"
+        y="2672.229999999999"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_kyrylo_nazarevych_sense <!--$-->(SXA-1 standard-cell
+          sensor exploration array)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b2420">
+    <a href="/chips/ttsky26d/194">
+      <rect
+        class="tile project"
+        data-addr="194"
+        x="1850.12"
+        y="2672.229999999999"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_atikshgupta06_rps <!--$-->(Rock Paper Scissors Referee +
+          Ring Oscillator)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b2430">
+    <a href="/chips/ttsky26d/864">
+      <rect
+        class="tile project"
+        data-addr="864"
+        x="1676.24"
+        y="558.789999999999"
+        width="161"
+        height="225.76"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_482017400365844481 <!--$-->(LED Pattern Sequencer)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b2440">
+    <a href="/chips/ttsky26d/196">
+      <rect
+        class="tile project"
+        data-addr="196"
+        x="2024"
+        y="2672.229999999999"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_pavansaradhyaec23_cachetaghitmiss <!--$-->(Cache Tag
+          Hit/Miss Controller)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b2450">
+    <a href="/chips/ttsky26d/143">
+      <rect
+        class="tile project"
+        data-addr="143"
+        x="110.4"
+        y="2843.5899999999992"
+        width="334.88"
+        height="225.76"
+      >
+        <title>
+          <!--$-->tt_um_dtc130 <!--$-->(A 6-bit Digital-to-Time Converter with
+          On-Chip Characterization)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b2460">
+    <a href="/chips/ttsky26d/494">
+      <rect
+        class="tile project analog"
+        data-addr="494"
+        x="2719.52"
+        y="1415.5899999999992"
+        width="334.88"
+        height="225.76"
+      >
+        <title>
+          <!--$-->tt_um_silicon_edge_ns_sar_adc <!--$-->(NS SAR ADC)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b2470">
+    <a href="/chips/ttsky26d/198">
+      <rect
+        class="tile project"
+        data-addr="198"
+        x="2197.88"
+        y="2672.229999999999"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_476708940031385601
+          <!--$-->(01_10_2026_4221to8421converter_doneinclass)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b2480">
+    <a href="/chips/ttsky26d/200">
+      <rect
+        class="tile project"
+        data-addr="200"
+        x="2371.76"
+        y="2672.229999999999"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_477606428220989441
+          <!--$-->(7segEncoder_with_priority_check)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b2490">
+    <a href="/chips/ttsky26d/202">
+      <rect
+        class="tile project"
+        data-addr="202"
+        x="2545.64"
+        y="2672.229999999999"
+        width="161"
+        height="111.52"
+      >
+        <title><!--$-->tt_um_wokwi_478036988590808065 <!--$--></title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b2500">
+    <a href="/chips/ttsky26d/204">
+      <rect
+        class="tile project"
+        data-addr="204"
+        x="2719.52"
+        y="2672.229999999999"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_bpaiz_multiplier <!--$-->(signed multiplier)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b2510">
+    <a href="/chips/ttsky26d/206">
+      <rect
+        class="tile project"
+        data-addr="206"
+        x="2893.3999999999996"
+        y="2672.229999999999"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_478038774502008833 <!--$-->(Deivids First
+          template)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b2520">
+    <a href="/chips/ttsky26d/865">
+      <rect
+        class="tile project"
+        data-addr="865"
+        x="1676.24"
+        y="387.42999999999904"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_479985847235750913 <!--$-->(FirstTiny)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b2530">
+    <a href="/chips/ttsky26d/867">
+      <rect
+        class="tile project"
+        data-addr="867"
+        x="1850.12"
+        y="387.42999999999904"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_479057132409419777 <!--$-->(Ghazal_TinyTapeout
+          Copy)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b2540">
+    <a href="/chips/ttsky26d/869">
+      <rect
+        class="tile project"
+        data-addr="869"
+        x="2024"
+        y="387.42999999999904"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_478037064629376001 <!--$-->(Gustav`s design)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b2550">
+    <a href="/chips/ttsky26d/871">
+      <rect
+        class="tile project"
+        data-addr="871"
+        x="2197.88"
+        y="387.42999999999904"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_479404015319023617 <!--$-->(JGs first Wokwi
+          Design)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b2560">
+    <a href="/chips/ttsky26d/873">
+      <rect
+        class="tile project"
+        data-addr="873"
+        x="2371.76"
+        y="387.42999999999904"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_janiss94_chipathon_logos <!--$-->(Chipathon Logos)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b2570">
+    <a href="/chips/ttsky26d/875">
+      <rect
+        class="tile project"
+        data-addr="875"
+        x="2545.64"
+        y="387.42999999999904"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_476712002646673409 <!--$-->(Johana Tiny TAPEOUT_1)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b2580">
+    <a href="/chips/ttsky26d/877">
+      <rect
+        class="tile project"
+        data-addr="877"
+        x="2719.52"
+        y="387.42999999999904"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_476698443791693825 <!--$-->(Lizmari´s first Wokwi
+          design)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b2590">
+    <a href="/chips/ttsky26d/879">
+      <rect
+        class="tile project"
+        data-addr="879"
+        x="2893.3999999999996"
+        y="387.42999999999904"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_476711704035237889 <!--$-->(Obed's sec wokwi
+          project Copy)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b2600">
+    <a href="/chips/ttsky26d/741">
+      <rect
+        class="tile project"
+        data-addr="741"
+        x="2024"
+        y="673.0299999999994"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_widdakay_lockin_impedance <!--$-->(Lock-in Impedance
+          Front End)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b2610">
+    <a href="/chips/ttsky26d/743">
+      <rect
+        class="tile project"
+        data-addr="743"
+        x="2197.88"
+        y="673.0299999999994"
+        width="161"
+        height="111.52"
+      >
+        <title><!--$-->tt_um_wokwi_480340178463509505 <!--$--></title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b2620">
+    <a href="/chips/ttsky26d/745">
+      <rect
+        class="tile project"
+        data-addr="745"
+        x="2371.76"
+        y="673.0299999999994"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_476711924172274689 <!--$-->(RENE Secret Safe -
+          Tiny Tapeout Copy Copy)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b2630">
+    <a href="/chips/ttsky26d/747">
+      <rect
+        class="tile project"
+        data-addr="747"
+        x="2545.64"
+        y="673.0299999999994"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_478037144820303873 <!--$-->(STANLEY_FIRST_WOKWI
+          DESIGN)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b2640">
+    <a href="/chips/ttsky26d/749">
+      <rect
+        class="tile project"
+        data-addr="749"
+        x="2719.52"
+        y="673.0299999999994"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_480343062074287105 <!--$-->(Semaforo_1_1 Copy (3))
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b2650">
+    <a href="/chips/ttsky26d/751">
+      <rect
+        class="tile project"
+        data-addr="751"
+        x="2893.3999999999996"
+        y="673.0299999999994"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_480338044733654017 <!--$-->(Sistema de seguridad
+          de temperatura)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b2660">
+    <a href="/chips/ttsky26d/943">
+      <rect
+        class="tile project"
+        data-addr="943"
+        x="110.4"
+        y="101.82999999999961"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_479071141067305985 <!--$-->(TA project)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b2670">
+    <a href="/chips/ttsky26d/941">
+      <rect
+        class="tile project"
+        data-addr="941"
+        x="284.28000000000003"
+        y="101.82999999999961"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_478044658852360193 <!--$-->(Tiny Tapeout)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b2680">
+    <a href="/chips/ttsky26d/939">
+      <rect
+        class="tile project"
+        data-addr="939"
+        x="458.16"
+        y="101.82999999999961"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_476698859317350401 <!--$-->(Tiny Tapeout Template
+          Andres)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b2690">
+    <a href="/chips/ttsky26d/937">
+      <rect
+        class="tile project"
+        data-addr="937"
+        x="632.04"
+        y="101.82999999999961"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_479056958744194049 <!--$-->(Tiny Tapeout Template
+          Copy)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b2700">
+    <a href="/chips/ttsky26d/935">
+      <rect
+        class="tile project"
+        data-addr="935"
+        x="805.92"
+        y="101.82999999999961"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_480320760817179649 <!--$-->(Tiny Tapeout Template
+          Copy)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b2710">
+    <a href="/chips/ttsky26d/933">
+      <rect
+        class="tile project"
+        data-addr="933"
+        x="979.8"
+        y="101.82999999999961"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_maxeland07_vulkos_chip_build <!--$-->(Vulkos chip build)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b2720">
+    <a href="/chips/ttsky26d/931">
+      <rect
+        class="tile project"
+        data-addr="931"
+        x="1153.6799999999998"
+        y="101.82999999999961"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_476709649981429761 <!--$-->(Truth Table LED Copy
+          fot test)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b2730">
+    <a href="/chips/ttsky26d/929">
+      <rect
+        class="tile project"
+        data-addr="929"
+        x="1327.5599999999997"
+        y="101.82999999999961"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_480341701522527233 <!--$-->(Traductor)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b2740">
+    <a href="/chips/ttsky26d/993">
+      <rect
+        class="tile project"
+        data-addr="993"
+        x="1676.24"
+        y="101.82999999999961"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_wokwi_478036821984564225 <!--$-->(Tiny Tapeout Template
+          Copy)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b2750">
+    <a href="/chips/ttsky26d/995">
+      <rect
+        class="tile project"
+        data-addr="995"
+        x="1850.12"
+        y="101.82999999999961"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_audris123_4_bit_binary_counter <!--$-->(pwm to binary)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b2760">
+    <a href="/chips/ttsky26d/526">
+      <rect
+        class="tile project analog"
+        data-addr="526"
+        x="110.4"
+        y="3414.7899999999995"
+        width="334.88"
+        height="225.76"
+      >
+        <title>
+          <!--$-->tt_um_ttsky26d_analog_compute
+          <!--$-->(ttsky26d_analog_compute)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b2770">
+    <a href="/chips/ttsky26d/997">
+      <rect
+        class="tile project"
+        data-addr="997"
+        x="2024"
+        y="101.82999999999961"
+        width="161"
+        height="111.52"
+      >
+        <title><!--$-->tt_um_dram3t <!--$-->(3T gain cell DRAM)</title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b2780">
+    <a href="/chips/ttsky26d/999">
+      <rect
+        class="tile project"
+        data-addr="999"
+        x="2197.88"
+        y="101.82999999999961"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_alu_secuencial <!--$-->(ALU con sumador de 8bits y
+          divisor haciendo uso de un pipeline)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b2790">
+    <a href="/chips/ttsky26d/482">
+      <rect
+        class="tile project analog"
+        data-addr="482"
+        x="1850.12"
+        y="1415.5899999999992"
+        width="161"
+        height="225.76"
+      >
+        <title>
+          <!--$-->tt_um_vishnu1355_vco_dsm <!--$-->(Ring-VCO Delta-Sigma ADC
+          with on-chip shift-add linearization)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b2800">
+    <a href="/chips/ttsky26d/1001">
+      <rect
+        class="tile project"
+        data-addr="1001"
+        x="2371.76"
+        y="101.82999999999961"
+        width="161"
+        height="111.52"
+      >
+        <title><!--$-->tt_um_bovi_one_bit_plc <!--$-->(One-bit PLC)</title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b2810">
+    <a href="/chips/ttsky26d/1003">
+      <rect
+        class="tile project"
+        data-addr="1003"
+        x="2545.64"
+        y="101.82999999999961"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_osrodas007_3shield_dycde_v1
+          <!--$-->(osrodas007_3shield_dycde_v1)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b2820">
+    <a href="/chips/ttsky26d/1005">
+      <rect
+        class="tile project"
+        data-addr="1005"
+        x="2719.52"
+        y="101.82999999999961"
+        width="161"
+        height="111.52"
+      >
+        <title>
+          <!--$-->tt_um_libokuohai_8bit_8klasse_art <!--$-->(8-Bit für die 8.
+          Klasse)
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b2830">
+    <a href="/chips/ttsky26d/139">
+      <rect
+        class="tile project"
+        data-addr="139"
+        x="458.16"
+        y="2843.5899999999992"
+        width="334.88"
+        height="225.76"
+      >
+        <title>
+          <!--$-->tt_um_pettit_microcomputer <!--$-->(MicroComputer (the
+          MicroCPU with its memory, stack and ports))
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b2840">
+    <a href="/chips/ttsky26d/649">
+      <rect
+        class="tile project"
+        data-addr="649"
+        x="632.04"
+        y="3985.99"
+        width="508.76"
+        height="225.76"
+      >
+        <title>
+          <!--$-->tt_um_2048_vga_game <!--$-->(2048 sliding tile puzzle game
+          (VGA))
+        </title>
+      </rect>
+    </a></svg
+  ><svg data-hk="03b2850">
+    <a href="/chips/ttsky26d/866">
+      <rect
+        class="tile project"
+        data-addr="866"
+        x="1850.12"
+        y="558.789999999999"
+        width="161"
+        height="225.76"
+      >
+        <title>
+          <!--$-->tt_um_silicon_art_vga_screensaver <!--$-->(VGA Screensaver
+          with Silicon Art ROM)
+        </title>
+      </rect>
+    </a></svg
+  ><!--$-->
+  <rect
+    class="tile"
+    x="2893.3999999999996"
+    y="101.82999999999961"
+    width="161"
+    height="111.52"
+  >
+    <title>Available</title>
+  </rect>
+</svg>

@@ -1,0 +1,29 @@
+# Required Tiny Tapeout system tiles
+https://github.com/TinyTapeout/tt-chip-rom
+https://github.com/TinyTapeout/ttsky26d-factory-test
+
+# NYDesign Fall 2026 submissions (Chip Design Tapeout Submissions CSV)
+https://github.com/rustysandwich/Daredevil
+https://github.com/jasonxuzechen/gfworkshop
+https://github.com/Skyvk18/101-password-lock
+https://github.com/ShaquanT/Shaquan-s-Number-Counter-IC
+https://github.com/dagalp/menorahwokwi
+https://github.com/aryshazaman282/Smart-Irrigation-Chip
+https://github.com/engIke/ttsky-direwolf
+https://github.com/AlexisVal08/ttsky-chip-design-lab2
+https://github.com/xvasiki/vasiki_intro_chip_design
+https://github.com/Kashak213/2-digit-adder
+https://github.com/milindguptaa/pulse-timer
+https://github.com/AdaoH3/tt-vga-art
+https://github.com/thaddeusag123/CityTech_Andgate_tag
+https://github.com/Hannybone888/Lab4_Tinytapeout
+https://github.com/CodeTurtle3180/The-Coolest-7-Segment-Binary-Decoder
+https://github.com/DeanYSimons/Open_Source_IC_Design_-IntroToECSE-
+https://github.com/ProAmGaming/ECSE-1010-Assignment-25
+https://github.com/hannahiza33/Lab4OpenIC
+https://github.com/Ben10124/OUR-4-bit-synchronous-up-counter
+https://github.com/IX350/O-Hearn_Smith_4_bit_asyn_up_counter
+https://github.com/ziggytron/ECSE-IC-Design
+https://github.com/Martian305/Group1_Owen_Elliot_Lab4A_Bonus
+https://github.com/NavNav42/Class-25-IC-Design-Submission
+https://github.com/CrazyDuck11/ECSE_D-Latchx4_Activity25_
