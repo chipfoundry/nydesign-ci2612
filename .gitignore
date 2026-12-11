@@ -12,5 +12,10 @@ shuttle_index.md
 # Auto generated foundry submission folder:
 foundry_submission/
 
+# Local hold-offs / ingest noise
+_held_off/
+reports/
+scripts/*.log
+
 # pip-compile
 *.egg-info

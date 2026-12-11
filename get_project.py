@@ -107,18 +107,18 @@ def parse_info_yaml(project_dir):
                 print("Error: wokwi_id not found in info.yaml for wokwi project")
                 return None
         
-        # Handle verilog projects
-        elif language == 'verilog':
+        # Handle Verilog / SystemVerilog projects
+        elif language in ('verilog', 'systemverilog'):
             if 'top_module' in project_data:
                 top_module = project_data['top_module']
-                print(f"Found verilog project with top_module: {top_module}")
+                print(f"Found {language} project with top_module: {top_module}")
                 return {'type': 'verilog', 'top_module': top_module}
             else:
-                print("Error: top_module not found in info.yaml for verilog project")
+                print(f"Error: top_module not found in info.yaml for {language} project")
                 return None
         
         else:
-            print(f"Error: Unsupported project language '{language}'. Supported languages: wokwi, verilog")
+            print(f"Error: Unsupported project language '{language}'. Supported languages: wokwi, verilog, systemverilog")
             return None
             
     except yaml.YAMLError as e:

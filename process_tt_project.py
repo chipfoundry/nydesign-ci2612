@@ -17,6 +17,7 @@ import subprocess
 import sys
 import os
 import csv
+import json
 import argparse
 import tempfile
 import shutil
@@ -216,6 +217,123 @@ def check_existing_gds_files(project_dir):
     return len(gds_files) > 0
 
 
+def github_owner_repo(github_url):
+    """Return 'owner/repo' from a GitHub URL."""
+    parsed = urlparse(github_url.strip())
+    path = parsed.path.strip("/")
+    if path.endswith(".git"):
+        path = path[:-4]
+    parts = [p for p in path.split("/") if p]
+    if len(parts) < 2:
+        return None
+    return f"{parts[0]}/{parts[1]}"
+
+
+def list_gds_runs(repo):
+    """Return GDS workflow runs, successful ones first, then others that may still have artifacts."""
+    workflows = ("gds.yaml", "gds.yml", "gds")
+    runs = []
+    for workflow in workflows:
+        result = subprocess.run(
+            [
+                "gh", "run", "list", "-R", repo, "--workflow", workflow,
+                "--json", "conclusion,databaseId,createdAt", "--limit", "30",
+            ],
+            capture_output=True,
+            text=True,
+        )
+        if result.returncode != 0:
+            continue
+        try:
+            runs = json.loads(result.stdout or "[]")
+        except json.JSONDecodeError:
+            continue
+        if runs:
+            break
+    if not runs:
+        result = subprocess.run(
+            [
+                "gh", "run", "list", "-R", repo,
+                "--json", "conclusion,databaseId,createdAt,name,workflowName", "--limit", "40",
+            ],
+            capture_output=True,
+            text=True,
+        )
+        if result.returncode == 0:
+            try:
+                all_runs = json.loads(result.stdout or "[]")
+            except json.JSONDecodeError:
+                all_runs = []
+            runs = [
+                run for run in all_runs
+                if "gds" in f"{run.get('workflowName') or ''} {run.get('name') or ''}".lower()
+            ]
+    # Newest first. A later GDS job can succeed (and produce tt_submission)
+    # even when the overall workflow is red (e.g. GL testbench not renamed).
+    runs = [r for r in runs if r.get("databaseId")]
+    runs.sort(key=lambda r: r.get("createdAt") or "", reverse=True)
+    return runs
+
+
+def download_tt_submission_artifact(github_url, project_dir):
+    """
+    Download the latest successful GitHub Actions tt_submission artifact
+    into project_dir. Returns True if GDS files are present afterwards.
+    """
+    repo = github_owner_repo(github_url)
+    if not repo:
+        print("   Could not parse owner/repo from GitHub URL")
+        return False
+
+    runs = list_gds_runs(repo)
+    if not runs:
+        print(f"   No GDS workflow run found for {repo}")
+        return False
+
+    extract_dir = os.path.join(project_dir, ".tt_artifact")
+    result = None
+    run_id = None
+    for run in runs:
+        run_id = run["databaseId"]
+        if os.path.exists(extract_dir):
+            shutil.rmtree(extract_dir)
+        os.makedirs(extract_dir, exist_ok=True)
+        print(f"   Downloading tt_submission artifact from {repo} run {run_id} ({run.get('conclusion')})")
+        result = subprocess.run(
+            [
+                "gh", "run", "download", str(run_id),
+                "-R", repo, "-n", "tt_submission", "-D", extract_dir,
+            ],
+            capture_output=True,
+            text=True,
+        )
+        if result.returncode == 0:
+            break
+        print(f"   Artifact download failed: {(result.stderr or result.stdout).strip()[:300]}")
+        result = None
+
+    if result is None or result.returncode != 0:
+        shutil.rmtree(extract_dir, ignore_errors=True)
+        return False
+
+    art_tt = os.path.join(extract_dir, "tt_submission")
+    dest_tt = os.path.join(project_dir, "tt_submission")
+    if os.path.isdir(art_tt):
+        if os.path.exists(dest_tt):
+            shutil.rmtree(dest_tt)
+        shutil.move(art_tt, dest_tt)
+    for name in ("info.yaml", "LICENSE"):
+        src = os.path.join(extract_dir, name)
+        if os.path.isfile(src):
+            shutil.copy2(src, os.path.join(project_dir, name))
+    art_docs = os.path.join(extract_dir, "docs", "info.md")
+    if os.path.isfile(art_docs):
+        os.makedirs(os.path.join(project_dir, "docs"), exist_ok=True)
+        shutil.copy2(art_docs, os.path.join(project_dir, "docs", "info.md"))
+    shutil.rmtree(extract_dir, ignore_errors=True)
+    return check_existing_gds_files(project_dir)
+
+
 def process_single_project(github_url, original_dir, temp_base_dir, skip_existing=False, use_existing_gds=False):
     """
     Process a single project from a GitHub URL.
@@ -278,6 +396,20 @@ def process_single_project(github_url, original_dir, temp_base_dir, skip_existin
         os.chdir(original_cwd)
         return False, "parse_error", "Could not parse project directory from output", None
     
+    # Disambiguate leftover template names so two tt_um_example tiles do not overwrite.
+    if project_dir == "tt_um_example":
+        repo = github_owner_repo(github_url) or ""
+        repo_name = repo.split("/")[-1].replace("-", "_") if repo else "repo"
+        unique_dir = f"tt_um_example_{repo_name}"
+        src = os.path.join(temp_base_dir, project_dir)
+        dst = os.path.join(temp_base_dir, unique_dir)
+        if os.path.exists(src):
+            if os.path.exists(dst):
+                shutil.rmtree(dst)
+            os.rename(src, dst)
+            print(f"⚠️  top_module is still tt_um_example; storing as {unique_dir}")
+            project_dir = unique_dir
+
     # Check if project already exists (if skip_existing is enabled)
     if skip_existing:
         projects_dir = os.path.join(original_dir, "projects")
@@ -301,6 +433,46 @@ def process_single_project(github_url, original_dir, temp_base_dir, skip_existin
         print(f"❌ Failed to change directory: {e}")
         os.chdir(original_cwd)
         return False, "internal_error", f"Failed to change directory: {e}", None
+
+    # Prefer a GitHub Actions tt_submission artifact over a local harden.
+    if use_existing_gds and not check_existing_gds_files(project_full_path):
+        print(f"📦 Looking for GitHub Actions tt_submission artifact")
+        if download_tt_submission_artifact(github_url, project_full_path):
+            print(f"   Downloaded GDS artifact into {project_dir}")
+        else:
+            print(f"⚠️  No existing GDS artifact found for: {github_url}")
+
+    has_existing_gds = check_existing_gds_files(project_full_path)
+    if use_existing_gds and has_existing_gds:
+        print(f"📦 Using existing GDS files from tt_submission directory")
+        print(f"   Skipping harden / tt-support-tools install")
+        copy_script = os.path.join(os.path.dirname(os.path.abspath(__file__)), "copy_hardened_project.py")
+        projects_dir = os.path.join(original_dir, "projects")
+        success, _ = run_command(
+            f"{PYTHON_CMD} {copy_script} -s . -p {projects_dir}",
+            "Copy hardened project files"
+        )
+        if not success:
+            print(f"❌ Failed to copy hardened project: {github_url}")
+            os.chdir(original_dir)
+            return False, "copy_error", "Failed to copy hardened project", None
+
+        current_dir = os.path.basename(os.getcwd())
+        print(f"\n{'='*60}")
+        print(f"Step: Update project manifest")
+        print(f"Project: {current_dir}")
+        print(f"GitHub URL: {github_url}")
+        print(f"Manifest location: {original_dir}")
+        print(f"{'='*60}")
+        if not update_project_manifest(current_dir, github_url, current_dir, original_dir):
+            print(f"⚠️  Failed to update project manifest for: {github_url}")
+        os.chdir(original_dir)
+        return True, None, None, project_dir
+
+    if use_existing_gds and not has_existing_gds:
+        print(f"❌ No GDS in the repo or GitHub Actions artifacts: {github_url}")
+        os.chdir(original_dir)
+        return False, "no_gds", "No tt_submission GDS in repo or GitHub Actions artifacts", None
     
     # Step 2: Clone tt-support-tools repository
     success, _ = run_command(

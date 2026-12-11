@@ -122,6 +122,7 @@ def copy_hardened_project(src_dir, project_name, projects_dir, verbose=False):
         ("tt_submission/stats", "stats"),
         ("LICENSE", "LICENSE"),
         ("tt_submission/commit_id.json", "commit_id.json"),
+        ("tt_submission/pdk.json", "pdk.json"),
         ("info.yaml", "info.yaml"),
         ("wokwi-diagram.json", "wokwi-diagram.json"),  # Optional file
     ]
@@ -142,8 +143,8 @@ def copy_hardened_project(src_dir, project_name, projects_dir, verbose=False):
                         print(f"  Checking and fixing commit_id.json...")
                     fix_commit_id_json(dst_path, verbose)
                     
-        elif src_item == "wokwi-diagram.json":
-            # wokwi-diagram.json is optional, so don't count it as an error
+        elif src_item in ("wokwi-diagram.json", "tt_submission/pdk.json"):
+            # Optional extras from some TT submissions
             if verbose:
                 print(f"  Optional file not found: {src_path}")
         else:

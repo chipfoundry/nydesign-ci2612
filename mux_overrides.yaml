@@ -1,3 +1,5 @@
+# NYDesign CI2612: digital student tiles only. Do not reserve the
+# sky-26d analog huge-mux slots (3, 19, 25).
 tt:
   huge_modules:
-    mux_id: [ 3, 19, 25 ]
+    mux_id: []
